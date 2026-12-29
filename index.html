@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sagitnote — Web Annotation · Documents · Snapshots · Collaboration</title>
-  <meta name="description" content="Sagitnote is a full-featured browser extension: 10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration, and cross-device cloud sync. Free after sign-up, local-first, export anytime.">
+  <meta name="description" content="Sagitnote is a full-featured browser extension: 10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration. No sign-up required to start; a free account adds cross-device cloud sync. Local-first data, export anytime.">
   <meta name="waffo-verify" content="074e5b93db9cb66b59bd537f589354d7">
   <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/">
 
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sagitnote">
   <meta property="og:title" content="Sagitnote — Web Annotation · Documents · Snapshots · Collaboration">
-  <meta property="og:description" content="Sagitnote is a full-featured browser extension: 10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration, and cross-device cloud sync. Free after sign-up, local-first, export anytime.">
+  <meta property="og:description" content="Sagitnote is a full-featured browser extension: 10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration. No sign-up required to start; a free account adds cross-device cloud sync. Local-first data, export anytime.">
   <meta property="og:url" content="https://jiangwb123.github.io/sagitnote-docs/">
   <meta property="og:image" content="https://jiangwb123.github.io/sagitnote-docs/image/checkout-banner-1200x630-en-light.png">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sagitnote — Web Annotation · Documents · Snapshots · Collaboration">
-  <meta name="twitter:description" content="10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration, cross-device cloud sync. Free after sign-up.">
+  <meta name="twitter:description" content="10 web annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration, cross-device cloud sync. No sign-up required to start.">
   <meta name="twitter:image" content="https://jiangwb123.github.io/sagitnote-docs/image/checkout-banner-1200x630-en-light.png">
 
   <link rel="icon" type="image/svg+xml" href="docs/assets/favicon.svg">
@@ -58,7 +58,7 @@
         "applicationCategory": "BrowserApplication",
         "operatingSystem": "Chrome 109+, Edge 109+",
         "browserRequirements": "Requires Chrome 109+ or Edge 109+ (Manifest V3)",
-        "description": "Web annotation browser extension: 10 annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration, and cross-device cloud sync. Free after sign-up, local-first, export anytime.",
+        "description": "Web annotation browser extension: 10 annotation tools, your own documents & PDF annotation, page snapshots, sharing & collaboration. No sign-up required to start; a free account adds cross-device cloud sync. Local-first, export anytime.",
         "url": "https://www.webnoteshub.com/",
         "logo": "https://www.webnoteshub.com/image/icon-512.png",
         "featureList": [
@@ -66,22 +66,25 @@
           "Arrow Drawing",
           "Flag Marker",
           "Rectangle Frame",
+          "Ellipse",
           "Page Screenshot",
-          "Image Rectangle",
+          "No sign-up required to start",
           "Freehand Drawing",
           "Text Note",
           "Element Mark",
-          "Image Annotation",
           "Own documents & PDF annotation",
           "Page snapshots",
           "Sharing links & collaboration",
+          "Live updates on shared pages",
+          "Annotate & collaborate on local folders (sites published for annotation, via tunnel or cloud hosting)",
+          "AI agent bridge (MCP) — AI coding assistants read your marks and apply the fixes",
           "Cross-device cloud sync"
         ],
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Free to use after sign-up",
+          "description": "Free to use — no sign-up required to start",
           "url": "https://www.webnoteshub.com/#pricing"
         },
         "isAccessibleForFree": true,
@@ -94,10 +97,18 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "Do I need to sign up to use Sagitnote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No — Sagitnote works right after install. An anonymous account is created automatically, every annotation tool is available immediately, and data is saved on this device. Because an anonymous identity has no password, you can't log into it on another device — anonymous data therefore <strong>cannot sync across devices</strong>. Export a backup or create a free account before switching devices or reinstalling your browser. Signing up (free) unlocks cross-device cloud sync, and your existing annotations move into your account automatically."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Is Sagitnote free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Sign up free and get every annotation tool, cloud sync, and collaboration (100 new annotations, 3 documents per day, 100MB cloud storage). Pro (US$6 for 1 month or US$50 for 1 year — one-time purchase) adds capacity: 1,000,000 annotations total, 2,000 new annotations per day, 20GB cloud storage, and 20M characters per document. Upgrade anytime; refund requests can be submitted within 14 days."
+              "text": "Yes. The free plan includes every annotation tool, cloud sync, and collaboration (100 new annotations, 3 documents per day, 100MB cloud storage). Pro (US$6 for 1 month or US$50 for 1 year — one-time purchase) adds capacity: 1,000,000 annotations total, 2,000 new annotations per day, 20GB cloud storage, and 20M characters per document. Upgrade anytime; refund requests can be submitted within 14 days."
             }
           },
           {
@@ -155,6 +166,14 @@
               "@type": "Answer",
               "text": "Click \"Forgot password?\" in the extension's sign-in box (or in the re-login prompt when your session expires) and follow the email verification steps to set a new one. Google-only accounts are covered too: resetting sets a password, so you can sign in with email as well."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI assistants work with my annotations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — optionally. The built-in MCP Agent Bridge connects your own AI coding assistants (Claude Code, Cursor, Copilot, and other MCP-compatible tools) to your annotation library with a personal key: they can read your marks with full context, open pages, take screenshots, and create marks. On your published Markdown sites, marks also carry the source file and line, so the assistant edits the real .md file instead of the rendered page. Agents announce themselves on the page, writes are limited to short windows you control, and the feature is off by default."
+            }
           }
         ]
       }
@@ -180,6 +199,8 @@
         <span>Sagitnote</span>
       </a>
       <div class="nav-links">
+        <a href="#publish" data-i18n="nav.publish">Publish</a>
+        <a href="#agent" data-i18n="nav.agent">AI Agents</a>
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#usecases" data-i18n="nav.usecases">Use Cases</a>
         <a href="#advanced" data-i18n="nav.advanced">Advanced</a>
@@ -206,7 +227,7 @@
         <span class="hero-title-line" data-i18n="hero.line1">Think on any page,</span>
         <span class="hero-title-line"><em data-i18n="hero.line2">leave your insights as annotations.</em></span>
       </h1>
-      <p class="hero-desc" data-i18n="hero.desc" data-i18n-mode="html">Sagitnote is a full-featured web annotation extension: ten annotation tools, your own documents &amp; PDF annotation, page snapshots, and sharing &amp; collaboration — <strong>free to use after sign-up</strong>. Local-first data, with cloud sync that follows you across devices.</p>
+      <p class="hero-desc" data-i18n="hero.desc" data-i18n-mode="html">Sagitnote is a full-featured web annotation extension: ten annotation tools, your own documents &amp; PDF annotation, page snapshots, and sharing &amp; collaboration — <strong>no sign-up required to start</strong>. It even ships a built-in MCP server: AI coding assistants can read your marks and apply the fixes. Anonymous data stays on this device only; a free account unlocks cloud sync across devices.</p>
       <div class="hero-actions">
         <a href="#" class="btn btn-primary" id="btn-install">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -286,6 +307,94 @@
     </div>
   </section>
 
+  <!-- Publish & Collaborate: core scenarios -->
+  <section class="section section-alt" id="publish">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" data-i18n="pub.label" data-i18n-mode="html">Publish &amp; Collaborate</span>
+        <h2 class="section-title" data-i18n="pub.title">From your computer to a link everyone can annotate</h2>
+        <p class="section-sub" data-i18n="pub.sub" data-i18n-mode="html">AI-generated pages, Obsidian vaults, Word / Excel / PDF files, photos, any region of any webpage — publish from your machine as a link. Recipients open it in any browser — <strong>no extension, no sign-up</strong> — and annotate; every mark reaches you in real time.</p>
+      </div>
+      <div class="pub-grid">
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="pub1.tag">AI Output Delivery</span>
+          <h3 class="advanced-title" data-i18n="pub1.title">AI-generated work? Send a link, not an attachment</h3>
+          <p class="advanced-desc" data-i18n="pub1.desc" data-i18n-mode="html">Have AI draft a proposal, a product spec, or a resume page on your computer, then publish it as a link straight from your machine: recipients open and read instantly, <strong>highlight and comment right on the page</strong>, and every comment <strong>lands back on your screen in real time</strong>. No downloads, no screenshot ping-pong.</p>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="M12 21L8.5 9l2-6"/><path d="M12 21l3.5-12-2-6"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="pub2.tag">Obsidian Vault</span>
+          <h3 class="advanced-title" data-i18n="pub2.title">Publish your Obsidian vault as a site people can talk back to</h3>
+          <p class="advanced-desc" data-i18n="pub2.desc" data-i18n-mode="html">Publish a local Obsidian vault (or any Markdown folder) exactly as it is — wikilinks, Callouts, formulas, and folder hierarchy all preserved. Readers don&rsquo;t just read: they <strong>highlight a line and ask a question under your note</strong>, and it reaches you live. A conversation, not a broadcast.</p>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/><path d="M21 6v12a2 2 0 0 1-2 2H9"/><path d="M9 8h6M9 12h6"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="pub3.tag" data-i18n-mode="html">Office Files &amp; Photos</span>
+          <h3 class="advanced-title" data-i18n="pub3.title">Word, Excel, PDF, photos — one link, comments on the exact line</h3>
+          <p class="advanced-desc" data-i18n="pub3.desc" data-i18n-mode="html">Import files into your own documents (converted locally), then share a single link. Recipients need <strong>no Office, no PDF reader, no download</strong> — they comment on the exact price row, contract clause, or photo, and feedback returns in real time. Reviews that used to take days on the phone wrap up in hours.</p>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="pub4.tag" data-i18n-mode="html">Web Region &rarr; Live Document</span>
+          <h3 class="advanced-title" data-i18n="pub4.title">A screenshot is a dead image. Clip a live document instead.</h3>
+          <p class="advanced-desc" data-i18n="pub4.desc" data-i18n-mode="html">Use the Page Screenshot tool to frame any region of any webpage — it becomes <strong>your own document</strong>, ready to publish and share, and others highlight and comment right on that clipped content. Collection, publishing, discussion — one chain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Agent Bridge: the feedback loop -->
+  <section class="section" id="agent">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" data-i18n="ai.label">AI Agent Bridge</span>
+        <h2 class="section-title" data-i18n="ai.title">Your marks become your AI assistant's to-do list</h2>
+        <p class="section-sub" data-i18n="ai.sub" data-i18n-mode="html">Stop pasting screenshots and describing "that button over there". Mark any page — or your published Markdown docs — and describe the change; your AI coding assistant reads every mark through the built-in MCP Agent Bridge, makes the fix, and reports back right on the mark. Works with Claude Code, Cursor, Copilot, and other MCP-compatible assistants.</p>
+      </div>
+      <div class="pub-grid">
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="ai1.tag">On web pages</span>
+          <h3 class="advanced-title" data-i18n="ai1.title">Point at the problem — the agent fixes the code</h3>
+          <p class="advanced-desc" data-i18n="ai1.desc" data-i18n-mode="html">Highlight the broken button, frame the misaligned card, note "this copy is stale" — on a staging site, a live app, or an AI-generated page. Your assistant receives each mark with the exact text, position, and your comment, makes the change in the code, then replies on the mark card and turns it green. No screenshot ping-pong, no "which element do you mean?"</p>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+          </div>
+          <span class="usecase-tag" data-i18n="ai2.tag" data-i18n-mode="html">Obsidian &amp; Markdown docs</span>
+          <h3 class="advanced-title" data-i18n="ai2.title">Feedback that lands in your source files</h3>
+          <p class="advanced-desc" data-i18n="ai2.desc" data-i18n-mode="html">Publish your Obsidian vault or any Markdown folder, mark lines as you review, and the agent gets more than a highlight: every mark carries the source file and line number, so the assistant opens the actual .md file, checks the passage, and edits your notes where they live. Canvas boards work the same way.</p>
+        </div>
+      </div>
+      <div class="ai-loop" role="list" aria-label="The feedback loop">
+        <span role="listitem" data-i18n="ai.loop1">Mark it on the page</span>
+        <span class="ai-loop-arrow" aria-hidden="true">→</span>
+        <span role="listitem" data-i18n="ai.loop2">The agent reads it via MCP</span>
+        <span class="ai-loop-arrow" aria-hidden="true">→</span>
+        <span role="listitem" data-i18n="ai.loop3">The agent edits the page or source file</span>
+        <span class="ai-loop-arrow" aria-hidden="true">→</span>
+        <span role="listitem" data-i18n="ai.loop4">It replies on the mark and turns it green</span>
+      </div>
+      <p class="ai-links">
+        <a href="visual-feedback-for-ai-coding-assistants.html" data-i18n="ai.guide">Full guide: visual feedback for AI coding assistants</a>
+        <span class="ai-links-dot" aria-hidden="true">·</span>
+        <a href="/docs/en/ai-agent-bridge.html" data-docs-page="ai-agent-bridge" data-i18n="ai.setup">Setup: the AI Agent Bridge docs</a>
+      </p>
+    </div>
+  </section>
+
   <!-- Annotation Tools -->
   <section class="section" id="features">
     <div class="container">
@@ -346,6 +455,18 @@
           <p class="feature-desc" data-i18n="feat.rectframe.desc">Draw a rectangle around any page area to spotlight it without covering content. Attach notes — great for circling key sections in reviews.</p>
         </div>
 
+        <!-- Ellipse -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <ellipse cx="20" cy="20" rx="14.5" ry="10.5" stroke="currentColor" stroke-width="2.2"/>
+              <ellipse cx="20" cy="20" rx="9" ry="5.5" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="feature-name" data-i18n="feat.ellipse.name">Ellipse</h3>
+          <p class="feature-desc" data-i18n="feat.ellipse.desc">Drag to draw an ellipse around any area; hold Shift for a perfect circle. Easy to select even with a thin stroke — a wide invisible hit zone opens its note when the cursor comes near the line. Line style (solid or dashed) follows the panel's default style.</p>
+        </div>
+
         <!-- Page Screenshot -->
         <div class="feature-card">
           <div class="feature-icon">
@@ -358,17 +479,17 @@
           <p class="feature-desc" data-i18n="feat.pagerect.desc">Select any page region to auto-capture a clean screenshot. Long pages support multi-segment stitching with auto thumbnails. Ideal for archiving and reporting.</p>
         </div>
 
-        <!-- Image Rectangle -->
+        <!-- No Sign-Up Needed -->
         <div class="feature-card">
           <div class="feature-icon">
             <svg viewBox="0 0 40 40" fill="none">
-              <rect x="6" y="8" width="28" height="24" rx="3" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.06"/>
-              <circle cx="14" cy="16" r="3" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M6 27L16 20l8 5 10-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="14" r="6" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M6 32c1.8-5.5 5.5-8 10-8s8.2 2.5 10 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M27 15l4 4 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
-          <h3 class="feature-name" data-i18n="feat.imgrect.name">Image Rectangle</h3>
-          <p class="feature-desc" data-i18n="feat.imgrect.desc">Drag to select any region of an image — the region is captured automatically. Annotate any image on a page and revisit it anytime.</p>
+          <h3 class="feature-name" data-i18n="feat.nosignup.name">No Sign-Up Needed</h3>
+          <p class="feature-desc" data-i18n="feat.nosignup.desc">Install and start annotating right away — an anonymous account is created automatically and every tool is available. Anonymous data stays on this device only and can't sync across devices; a free account unlocks cloud sync and carries your annotations over.</p>
         </div>
 
         <!-- Freehand -->
@@ -392,7 +513,7 @@
             </svg>
           </div>
           <h3 class="feature-name" data-i18n="feat.textnote.name">Text Note</h3>
-          <p class="feature-desc" data-i18n="feat.textnote.desc">Add floating note cards anywhere on a page. Choose hover tooltips or always-visible notes; adjust the font size and color, and drag them anywhere. Close a note when you're done — it collapses into a small bubble icon you can click to bring it back.</p>
+          <p class="feature-desc" data-i18n="feat.textnote.desc" data-i18n-mode="html">Add floating note cards anywhere on a page. Choose hover tooltips or always-visible notes; adjust the font size and color, and drag them anywhere. Close a note when you're done — it collapses into a small bubble icon you can click to bring it back.</p>
         </div>
 
         <!-- Element Mark -->
@@ -406,21 +527,6 @@
           </div>
           <h3 class="feature-name" data-i18n="feat.elemmark.name">Element Mark</h3>
           <p class="feature-desc" data-i18n="feat.elemmark.desc">Hover to preview, click to frame an entire element — buttons, cards, navigation. The outline snaps to the element, so "this one" is unmistakable.</p>
-        </div>
-
-        <!-- Image Click Annotation -->
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg viewBox="0 0 40 40" fill="none">
-              <rect x="5" y="6" width="30" height="23" rx="3" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.06"/>
-              <circle cx="13" cy="14" r="3" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M5 24L15 17l7 4 13-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="30" cy="30" r="6" stroke="currentColor" stroke-width="2"/>
-              <path d="M30 27.5v5M27.5 30h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <h3 class="feature-name" data-i18n="feat.imganno.name">Image Annotation</h3>
-          <p class="feature-desc" data-i18n="feat.imganno.desc">Click any image on a page to annotate it. Images are auto-saved and can be backed up to the cloud, viewable across devices.</p>
         </div>
       </div>
     </div>
@@ -631,7 +737,7 @@
             <span class="usecase-tag" data-i18n="uc6.tag" data-i18n-mode="html">Medical Imaging &amp; Visual Analysis</span>
             <h3 class="usecase-title" data-i18n="uc6.title">Mark regions of interest — let images tell the diagnostic story</h3>
             <p class="usecase-intro" data-i18n="uc6.intro">The web is full of professional imagery — DICOM medical scans, pathology slides, satellite maps, high-res art scans. You need to precisely mark regions and attach analytical notes.</p>
-            <p class="usecase-desc" data-i18n="uc6.desc" data-i18n-mode="html">The <strong>Image Rectangle tool</strong> lets you drag-select any region on a web image, auto-capture a clear screenshot, and attach text notes. Radiologists can <strong>mark lesions</strong> on online imaging platforms and note differential diagnoses. Pathologists can <strong>circle abnormal cell clusters</strong> on virtual slides. Art analysts can <strong>frame brushstroke details</strong> on high-res painting scans and annotate technique analysis. All annotated screenshots are auto-archived, and <strong>cloud sync</strong> means annotations made on the clinic workstation can be reviewed on your tablet at home. Export annotations as <strong>Markdown</strong> to compile consultation reports or teaching cases.</p>
+            <p class="usecase-desc" data-i18n="uc6.desc" data-i18n-mode="html">The <strong>Page Screenshot tool</strong> lets you frame any key region on professional imagery pages, auto-capturing a clear screenshot with your text notes attached. Radiologists can <strong>mark lesions</strong> on online imaging platforms and note differential diagnoses. Pathologists can <strong>circle abnormal cell clusters</strong> on virtual slides. Art analysts can <strong>frame brushstroke details</strong> on high-res painting scans and annotate technique. All annotated captures are auto-archived, and <strong>cloud sync</strong> means annotations made on the clinic workstation can be reviewed on your tablet at home. Export annotations as <strong>Markdown</strong> to compile consultation reports or teaching cases.</p>
           </div>
           <div class="usecase-visual">
             <div class="usecase-illustration" style="--uc-color: #12875F">
@@ -707,7 +813,7 @@
             <span class="usecase-tag" data-i18n="uc7.tag" data-i18n-mode="html">Team Collaboration</span>
             <h3 class="usecase-title" data-i18n="uc7.title">One link — review comments stay on the document</h3>
             <p class="usecase-intro" data-i18n="uc7.intro">Editing, review, and mentoring feedback — nothing hurts more than feedback that leaves you guessing.</p>
-            <p class="usecase-desc" data-i18n="uc7.desc" data-i18n-mode="html">Create a share link for a <strong>document of your own</strong> or a <strong>document snapshot</strong> — recipients open it in any browser, <strong>no extension required</strong>. Combine <strong>view / annotate / reply / edit</strong> permissions, add a <strong>password</strong>, and set a <strong>1–30 day expiry</strong> that lapses automatically. Their annotations appear on your document with author names; reply to each one right there, so the discussion lives in the original text — and you can <strong>convert others' annotations</strong> into your own when needed. For editors working with authors, mentors grading assignments, and consultants delivering review findings.</p>
+            <p class="usecase-desc" data-i18n="uc7.desc" data-i18n-mode="html">Create a share link for a <strong>document of your own</strong> or a <strong>document snapshot</strong> — recipients open it in any browser, <strong>no extension required</strong>. Combine <strong>view / annotate / reply / edit</strong> permissions, add a <strong>password</strong>, and set a <strong>1–30 day expiry</strong> that lapses automatically. Their annotations appear live on your document, with author names — everyone open on the page sees them within seconds; reply to each one right there, so the discussion lives in the original text — and you can <strong>convert others' annotations</strong> into your own when needed. For editors working with authors, mentors grading assignments, and consultants delivering review findings.</p>
           </div>
         </div>
 
@@ -757,7 +863,7 @@
       <div class="section-header">
         <span class="section-label" data-i18n="share.label" data-i18n-mode="html">Sharing &amp; Collaboration</span>
         <h2 class="section-title" data-i18n="share.title">Share your documents, gather everyone's thoughts</h2>
-        <p class="section-sub" data-i18n="share.sub">Send a link to your own documents or document snapshots — friends highlight and annotate right in their browser, and you exchange ideas through replies. No extension needed on their side.</p>
+        <p class="section-sub" data-i18n="share.sub">Send a link to your own documents, document snapshots, or published sites — friends highlight and annotate right in their browser, changes show up for everyone within seconds, and you exchange ideas through replies. No extension needed on their side.</p>
       </div>
       <figure class="share-visual">
         <img src="image/share-annotate-illustration-1280x800.png" width="1280" height="800" loading="lazy" alt="Workflow illustration: you share DOC, IMG and MD files from your laptop; three friends annotate their copies with highlights, circles and notes; a REPLY loop with chat bubbles shows the discussion going back and forth.">
@@ -771,7 +877,7 @@
     <div class="container">
       <div class="section-header">
         <span class="section-label" data-i18n="steps.label">Get Started</span>
-        <h2 class="section-title" data-i18n="steps.title">Install, register, start annotating</h2>
+        <h2 class="section-title" data-i18n="steps.title">Install and start annotating</h2>
       </div>
 
       <div class="steps">
@@ -783,8 +889,8 @@
         <div class="step-connector"></div>
         <div class="step">
           <div class="step-number">2</div>
-          <h3 class="step-title" data-i18n="step2.title">Create Account</h3>
-          <p class="step-desc" data-i18n="step2.desc">Sign up with an email code, or sign in with one click using Google or GitHub. The free tier includes all annotation tools and cloud sync.</p>
+          <h3 class="step-title" data-i18n="step2.title">Create an account (optional)</h3>
+          <p class="step-desc" data-i18n="step2.desc">Sign up with an email code, or sign in with one click using Google or GitHub — this step is optional. An anonymous account is created automatically at install, so every annotation tool works without signing up. But an anonymous identity has no password and can't be logged into elsewhere: anonymous data stays on this device only and can't sync across devices. Signing up carries your data into your account and unlocks cloud sync. The free plan includes all annotation tools and cloud sync.</p>
         </div>
         <div class="step-connector"></div>
         <div class="step">
@@ -812,6 +918,15 @@
           <div>
             <h3 class="advanced-title" data-i18n="adv.sync.name">Cross-Device Cloud Sync</h3>
             <p class="advanced-desc" data-i18n="adv.sync.desc">Annotations, documents, snapshots, and folders back up automatically to your account and restore on sign-in. Cloud sync with 100MB storage on Free, 20GB on Pro. Changes flow both ways; when conflicts happen, the latest edit wins.</p>
+          </div>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+          </div>
+          <div>
+            <h3 class="advanced-title" data-i18n="adv.agent.name">AI Agent Bridge (MCP)</h3>
+            <p class="advanced-desc" data-i18n="adv.agent.desc">Connect MCP-compatible AI assistants (Claude, Cursor, and others) to your own annotation library with a personal API key: agents can open your pages, read your annotations, take screenshots, and create marks for you — strictly within your own data. Agents announce themselves on the page as they work, and annotation writes are limited to a short window the extension opens for them. Off by default; enable and manage keys in the extension's settings.</p>
           </div>
         </div>
         <div class="advanced-card">
@@ -846,8 +961,17 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.share.name">Sharing & Collaboration</h3>
-            <p class="advanced-desc" data-i18n="adv.share.desc">Create share links for your own documents and document snapshots: combine view / annotate / reply / edit permissions, with optional password protection and 1–30 day expiry. Recipients need no extension — the shared page works in any browser, on desktop and mobile, and replies stay right on the document.</p>
+            <h3 class="advanced-title" data-i18n="adv.share.name" data-i18n-mode="html">Sharing & Collaboration</h3>
+            <p class="advanced-desc" data-i18n="adv.share.desc">Create share links for your own documents, document snapshots, and published local sites: combine view / annotate / reply / edit permissions, with optional password protection and 1–30 day expiry. Recipients need no extension — the shared page works in any browser, on desktop and mobile, and everything is live: annotations and replies appear on everyone's open pages within seconds.</p>
+          </div>
+        </div>
+        <div class="advanced-card">
+          <div class="advanced-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="7" rx="2"/><rect x="2" y="13" width="20" height="7" rx="2"/><path d="M6 7.5h.01M6 16.5h.01"/></svg>
+          </div>
+          <div>
+            <h3 class="advanced-title" data-i18n="adv.sitepublish.name">Annotate a Local Folder</h3>
+            <p class="advanced-desc" data-i18n="adv.sitepublish.desc">Bring a folder of HTML or Markdown files on your computer (say, an Obsidian vault) into Sagitnote so you and your collaborators can highlight, annotate, and reply on its pages just like on any web page — wikilinks, callouts, and math render out of the box. Share the whole site with a single link when you need to; changes sync in real time. This is an annotation and collaboration feature, not web hosting.</p>
           </div>
         </div>
         <div class="advanced-card">
@@ -855,7 +979,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.export.name">Import, Export & Backup</h3>
+            <h3 class="advanced-title" data-i18n="adv.export.name" data-i18n-mode="html">Import, Export & Backup</h3>
             <p class="advanced-desc" data-i18n="adv.export.desc">Export as JSON / CSV / Markdown (Obsidian-compatible; Pro adds HTML), or make a one-click full backup (.json.gz). On import, choose to skip, merge, or overwrite — it's your data, after all.</p>
           </div>
         </div>
@@ -873,7 +997,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.frame.name">Multi-Frame & Cross-Origin</h3>
+            <h3 class="advanced-title" data-i18n="adv.frame.name" data-i18n-mode="html">Multi-Frame & Cross-Origin</h3>
             <p class="advanced-desc" data-i18n="adv.frame.desc">Annotate inside iframes and nested frames. Smart detection of multiple frame zones lets you choose the target and switch seamlessly.</p>
           </div>
         </div>
@@ -891,7 +1015,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.palette.name">Palette, Tags & Folders</h3>
+            <h3 class="advanced-title" data-i18n="adv.palette.name" data-i18n-mode="html">Palette, Tags & Folders</h3>
             <p class="advanced-desc" data-i18n="adv.palette.desc">A configurable 6-color palette with saved color schemes. Tag annotations, then organize with folder trees, favorites, full-text search, and bulk actions — effortless even at scale.</p>
           </div>
         </div>
@@ -900,7 +1024,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="10" x2="6" y2="10.01"/><line x1="10" y1="10" x2="10" y2="10.01"/><line x1="14" y1="10" x2="14" y2="10.01"/><line x1="18" y1="10" x2="18" y2="10.01"/><line x1="7" y1="14" x2="7" y2="14.01"/><line x1="11" y1="14" x2="11" y2="14.01"/><line x1="15" y1="14" x2="15" y2="14.01"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.keys.name">Shortcuts & Themes</h3>
+            <h3 class="advanced-title" data-i18n="adv.keys.name" data-i18n-mode="html">Shortcuts & Themes</h3>
             <p class="advanced-desc" data-i18n="adv.keys.desc">Keys 1–8 switch tools, C cycles colors, S cycles styles, and D toggles the annotations drawer. Choose light, dark, or sepia themes — or follow your system automatically.</p>
           </div>
         </div>
@@ -909,7 +1033,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
           </div>
           <div>
-            <h3 class="advanced-title" data-i18n="adv.security.name">Security & Privacy</h3>
+            <h3 class="advanced-title" data-i18n="adv.security.name" data-i18n-mode="html">Security & Privacy</h3>
             <p class="advanced-desc" data-i18n="adv.security.desc">HTTPS everywhere; documents and snapshots are sanitized server-side against script injection; share passwords are stored encrypted and links can be revoked instantly; card details go straight to our payment processor and never touch our servers.</p>
           </div>
         </div>
@@ -933,17 +1057,18 @@
             <div class="pricing-price">
               <span class="pricing-amount" data-i18n="price.free.amount">Free</span>
             </div>
-            <p class="pricing-desc" data-i18n="price.free.desc">Sign up and go — covers personal, everyday annotation</p>
+            <p class="pricing-desc" data-i18n="price.free.desc">Install and go — covers personal, everyday annotation</p>
           </div>
           <ul class="pricing-features">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f1">All 10 annotation tools, including text highlights</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f2">50,000 annotations total · up to 50 per page</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f2b">Up to 5 per annotation type on a page · text highlights not separately capped</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f3">Cloud sync, sharing & collaboration, image upload — all included (sync volume subject to daily caps)</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f3" data-i18n-mode="html">Cloud sync, sharing & collaboration, image upload — all included (sync volume subject to daily caps)</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f4">100MB cloud storage</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f5">100 new annotations, 3 documents & 2,000 imports per day</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f5" data-i18n-mode="html">100 new annotations, 3 documents & 2,000 imports per day</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f6" data-i18n-mode="html">Export as JSON / CSV / Markdown</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f8">3 active shares · 20 replies per shared page</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.free.f9">Annotate &amp; collaborate on local folders: 1 tunnel site (tunnel mode only)</span></li>
             <li class="pricing-feature-muted" data-i18n="price.free.f7">Up to 5M characters per document / snapshot</li>
           </ul>
           <a href="#" class="btn btn-primary pricing-cta btn-install" data-i18n="price.free.cta">Install Free</a>
@@ -961,12 +1086,13 @@
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><strong data-i18n="price.pro.f1">All Free features included</strong></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f2">1,000,000 annotations total · up to 300 per page</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f3">20GB cloud storage</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f4">2,000 annotations, 100 documents & 10,000 imports per day · no per-type page caps</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f4" data-i18n-mode="html">2,000 annotations, 100 documents & 10,000 imports per day · no per-type page caps</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f5">200 active shares · 200 replies per shared page</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f6">Export JSON / CSV / Markdown / HTML · up to 20M characters per document</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f7">Refund requests accepted within 14 days (subject to review) · email support</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="price.pro.f8">Annotate &amp; collaborate on local folders: 3 tunnel + 3 hosted · 512 MB hosted storage</span></li>
           </ul>
-          <a href="#" class="btn btn-primary pricing-cta btn-install" data-i18n="price.pro.cta">Install & Go Pro</a>
+          <a href="#" class="btn btn-primary pricing-cta btn-install" data-i18n="price.pro.cta" data-i18n-mode="html">Install & Go Pro</a>
           <p class="pricing-cta-note" data-i18n="price.pro.note" data-i18n-mode="html">Install the extension → sign up → upgrade in one click<br>(US$6 / 1 month · US$50 / 1 year — one-time purchase; repeat purchases extend your current expiry)</p>
         </div>
       </div>
@@ -1031,8 +1157,12 @@
 
       <div class="faq-list">
         <details class="faq-item">
+          <summary data-i18n="faq.q0">Do I need to sign up to use Sagitnote?</summary>
+          <p data-i18n="faq.a0" data-i18n-mode="html">No — Sagitnote works right after install. An anonymous account is created automatically, every annotation tool is available immediately, and data is saved on this device. Because an anonymous identity has no password, you can't log into it on another device — anonymous data therefore <strong>cannot sync across devices</strong>. Export a backup or create a free account before switching devices or reinstalling your browser. Signing up (free) unlocks cross-device cloud sync, and your existing annotations move into your account automatically.</p>
+        </details>
+        <details class="faq-item">
           <summary data-i18n="faq.q1">Is Sagitnote free?</summary>
-          <p data-i18n="faq.a1" data-i18n-mode="html">Yes. Sign up free and get every annotation tool, cloud sync, and collaboration (100 new annotations, 3 documents per day, 100MB cloud storage). Pro (US$6 for 1 month or US$50 for 1 year — one-time purchase) adds capacity: 1,000,000 annotations total, 2,000 new annotations per day, 20GB cloud storage, and 20M characters per document. Upgrade anytime; refund requests can be submitted within 14 days.</p>
+          <p data-i18n="faq.a1" data-i18n-mode="html">Yes. The free plan includes every annotation tool, cloud sync, and collaboration (100 new annotations, 3 documents per day, 100MB cloud storage). Pro (US$6 for 1 month or US$50 for 1 year — one-time purchase) adds capacity: 1,000,000 annotations total, 2,000 new annotations per day, 20GB cloud storage, and 20M characters per document. Upgrade anytime; refund requests can be submitted within 14 days.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq.q2">Where does my data live? Can anyone else see it?</summary>
@@ -1062,6 +1192,10 @@
           <summary data-i18n="faq.q8">What if I forget my password?</summary>
           <p data-i18n="faq.a8" data-i18n-mode="html">Click "Forgot password?" in the extension's sign-in box (or in the re-login prompt when your session expires) and follow the email verification steps to set a new one. Google-only accounts are covered too: resetting sets a password, so you can sign in with email as well.</p>
         </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q9">Can AI assistants work with my annotations?</summary>
+          <p data-i18n="faq.a9" data-i18n-mode="html">Yes — optionally. The built-in MCP Agent Bridge connects your own AI coding assistants (Claude Code, Cursor, Copilot, and other MCP-compatible tools) to your annotation library with a personal key: they can read your marks with full context, open pages, take screenshots, and create marks. On your published Markdown sites, marks also carry the source file and line, so the assistant edits the real .md file instead of the rendered page. Agents announce themselves on the page, writes are limited to short windows you control, and the feature is off by default.</p>
+        </details>
       </div>
 
       <p class="faq-more"><a href="/docs/" data-docs-link data-i18n="faq.more">More answers in the help docs →</a></p>
@@ -1072,7 +1206,7 @@
   <section class="cta-band">
     <div class="container">
       <h2 class="cta-title" data-i18n="cta.title">Ready to get started?</h2>
-      <p class="cta-desc" data-i18n="cta.desc">Install Sagitnote, sign up for a free account, and start leaving your thoughts on the web.</p>
+      <p class="cta-desc" data-i18n="cta.desc">Install Sagitnote and start leaving your thoughts on the web right away — add a free account anytime you want cross-device sync.</p>
       <div class="cta-actions">
         <a href="#" class="btn btn-primary btn-lg" id="btn-install-bottom">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1087,7 +1221,7 @@
           <span data-i18n="cta.edge">Edge Add-ons</span>
         </a>
       </div>
-      <p class="cta-version" data-i18n="cta.version">v1.0.0 · Chrome 109+ · Edge 109+</p>
+      <p class="cta-version" data-i18n="cta.version">v1.1.4 · Chrome 109+ · Edge 109+</p>
     </div>
   </section>
 
@@ -1114,6 +1248,7 @@
         <div class="footer-cols">
           <div class="footer-col">
             <div class="footer-col-title" data-i18n="footer.colProduct">Product</div>
+            <a href="#publish" data-i18n="nav.publish">Publish</a>
             <a href="#features" data-i18n="nav.features">Features</a>
             <a href="#usecases" data-i18n="nav.usecases">Use Cases</a>
             <a href="#pricing" data-i18n="nav.pricing">Pricing</a>

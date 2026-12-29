@@ -60,7 +60,7 @@
         <h2 class="docs-h2" id="panel">The control panel at a glance</h2>
         <p>When Sagitnote is active on a page, the control panel floats above the content. Drag the handle on its left edge to move it anywhere; click <strong>—</strong> to minimize it to a small tab while you read.</p>
         <figure class="docs-figure">
-          <img class="docs-figure-img docs-figure-img--natural" src="../assets/img/en/tools-toolbar-anatomy.png" width="90" height="735" alt="The Sagitnote control panel toolbar">
+          <img class="docs-figure-img docs-figure-img--natural" src="../assets/img/en/tools-toolbar-anatomy.png" width="105" height="705" alt="The Sagitnote control panel toolbar">
           <figcaption><strong>Fig. 1</strong> — The control panel: drag handle, minimize, undo, tool buttons, line width, color, styles, Auto, Browse, and the More (⋯) menu.</figcaption>
         </figure>
         <div class="doc-table-wrap">
@@ -70,7 +70,7 @@
               <tr><td>⠿ handle</td><td>Drag to move the panel anywhere on the page. Drag it past the right or bottom edge and the panel switches between horizontal and vertical layouts automatically.</td></tr>
               <tr><td>— minimize</td><td>Collapse the panel to a small tab; click again to restore.</td></tr>
               <tr><td>↶ undo</td><td>Undo the annotation you just created (<kbd class="docs-kbd">Ctrl</kbd>+<kbd class="docs-kbd">Z</kbd> works too).</td></tr>
-              <tr><td>Tool buttons</td><td>Arrow, Flag, Rectangle Frame, Image Rectangle, Page Screenshot, Freehand Line, Text Note, Element Mark.</td></tr>
+              <tr><td>Tool buttons</td><td>Arrow, Flag, Rectangle Frame, Ellipse, Page Screenshot, Freehand Line, Text Note, Element Mark.</td></tr>
               <tr><td>Width</td><td>Stroke thickness (1–5 px) for drawing tools; also sets the font size of text notes.</td></tr>
               <tr><td><strong>A</strong> color</td><td>The current color used by new annotations.</td></tr>
               <tr><td>Style group</td><td>Text highlight styles: fill, border, underline, wavy, text color.</td></tr>
@@ -121,11 +121,11 @@
         <h3 class="docs-h3" id="tool-rect-frame">Rectangle Frame</h3>
         <p>Drag to draw a rectangle outline around any region — a paragraph, a price, a photo — to say “look here”.</p>
 
-        <h3 class="docs-h3" id="tool-image-rect">Image Rectangle</h3>
-        <p>Works on images only: when this tool is active, hover over a picture (the cursor becomes a crosshair) and drag to draw a solid rectangle over it. Sagitnote remembers the image, and — with <strong>auto-save images</strong> enabled in Settings (on by default) — keeps a local copy of it so your mark survives even if the image later changes or goes offline.</p>
+        <h3 class="docs-h3" id="tool-ellipse">Ellipse</h3>
+        <p>Drag to draw an ellipse outline fitted to the region you sweep out. Hold <kbd class="docs-kbd">Shift</kbd> while dragging to constrain it to a perfect circle. Ellipses are easy to point at even with a thin stroke — a wide invisible hit zone means hovering near the line is enough to open it. Like rectangle frames and freehand lines, an ellipse uses the line style (solid or dashed) chosen in the panel's <strong>Default Style</strong> popup.</p>
 
         <h3 class="docs-h3" id="tool-page-screenshot">Page Screenshot</h3>
-        <p>Drag to select any region of the page — Sagitnote captures it as an image annotation. If the region extends beyond the visible screen, the page is scrolled and stitched automatically, so tall sections can be captured in one drag. The capture is stored with your annotations and shown as a thumbnail in the drawer and the Annotation Manager.</p>
+        <p>Drag to select any region of the page — Sagitnote captures it as a screenshot annotation. If the region extends beyond the visible screen, the page is scrolled and stitched automatically, so tall sections can be captured in one drag. The capture is stored with your annotations and shown as a thumbnail in the drawer and the Annotation Manager.</p>
 
         <h3 class="docs-h3" id="tool-freehand">Freehand Line</h3>
         <p>Draw freely with the mouse or a stylus — circle a typo, underline a phrase, sketch a shape.</p>
@@ -137,8 +137,8 @@
         <p>Move your cursor around the page and Sagitnote outlines whole elements — a button, an image, a card, a link. Click to mark the element itself. Element marks are more robust than drawings when a page's layout shifts.</p>
 
         <figure class="docs-figure">
-          <img class="docs-figure-img" src="../assets/img/en/tools-draw-examples.png" width="1440" height="900" alt="A page with an arrow, rectangle, and freehand drawing">
-          <figcaption><strong>Fig. 3</strong> — Drawing tools in action: an arrow, a rectangle frame, and a freehand circle.</figcaption>
+          <img class="docs-figure-img" src="../assets/img/en/tools-draw-examples.png" width="1440" height="900" alt="A page with an ellipse, a rectangle frame, a freehand circle, and an arrow">
+          <figcaption><strong>Fig. 3</strong> — Drawing tools in action: an ellipse on the heading, a rectangle frame around a paragraph, a freehand circle around a phrase, and an arrow.</figcaption>
         </figure>
       </section>
 
@@ -155,7 +155,6 @@
         <ul class="docs-list">
           <li><strong>Text highlights</strong> — the bubble sits inline, right after the highlighted text.</li>
           <li><strong>Drawing marks</strong> (arrow, rectangle frame, screenshot, flag, freehand, element mark) — the bubble hangs next to the mark, usually at its top-right corner.</li>
-          <li><strong>Image annotation</strong> (whole-image note) — the pen icon next to the image doubles as the bubble.</li>
         </ul>
         <p>Click the bubble to reopen the note. On a computer you can also <strong>hover</strong> the bubble for a quick preview card — note, author, and tags at a glance. (Touch screens skip the hover preview, so tapping always opens the full popup.)</p>
         <p>To hide every open card at once, use the <strong>💬 popups toggle</strong> on the panel — "Close all annotation popups". The toggle is remembered, so if you prefer a clean page, it stays that way on your next visit. Editing a note and saving reopens its card so you can see the result.</p>

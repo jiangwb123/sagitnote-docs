@@ -71,11 +71,11 @@
         <p>Sagitnote 在你正在阅读的网页之上叠加一层"标注层"。所有操作都在原页面完成，无需跳出页面。</p>
         <ul class="docs-list">
           <li><strong>文本高亮</strong> — 六种颜色标记任意句子，支持填充、边框、下划线、波浪线、字色五种样式，并可附加批注。</li>
-          <li><strong>绘图工具</strong> — 箭头、矩形框、自由线条、旗帜、文字批注，钉在页面任意位置。</li>
-          <li><strong>截图</strong> — 把整个页面或选定区域截成图片批注。</li>
+          <li><strong>绘图工具</strong> — 箭头、矩形框、椭圆、自由线条、旗帜、文字批注，钉在页面任意位置。</li>
+          <li><strong>截图</strong> — 把整个页面或选定区域截成截图标注。</li>
           <li><strong>元素标记</strong> — 把按钮、图片、链接等整个元素收藏为标记。</li>
           <li><strong>标注管理器</strong> — 所有标注自动汇入个人库，支持文件夹、搜索、编辑与导出。</li>
-          <li><strong>云同步与分享</strong> — 多设备保持一致，还能把标注分享给他人（免费版受每日新建限额约束）。</li>
+          <li><strong>云同步与分享</strong> — 多设备保持一致，还能把标注分享给他人；分享页上的改动实时可见（免费版受每日新建限额约束）。</li>
         </ul>
       </section>
 
@@ -86,7 +86,7 @@
             <div class="doc-step-title">安装扩展</div>
             <div class="doc-step-body">
               <p><strong>推荐方式：从官方商店一键安装</strong>——<a href="https://chromewebstore.google.com/detail/sagitnote/llajphjgjgmplakjdjoaghojmgogghic" target="_blank" rel="noopener">Chrome 应用商店</a>或 <a href="https://microsoftedge.microsoft.com/addons/detail/nkepoeakeihkniefgjeofdfhmfmdaedd" target="_blank" rel="noopener">Edge 加载项</a>，安装后随商店自动更新。也可以从 <a href="../../index.html">Sagitnote 官网首页</a>的安装按钮进入。</p>
-              <p>也可以手动加载官网直装包：<a href="/downloads/sagitnote-1.0.2-web.zip" download data-install-zip>下载 Sagitnote 安装包（.zip）</a>并解压到一个长期保留的文件夹。然后打开 <code>chrome://extensions</code>（Edge 为 <code>edge://extensions</code>），开启<strong>开发者模式</strong>，点击<strong>加载已解压的扩展程序</strong>，选择解压出的文件夹。</p>
+              <p>也可以手动加载官网直装包：<a href="/downloads/sagitnote-1.1.4-web.zip" download data-install-zip>下载 Sagitnote 直装包（.zip）</a>并解压到一个长期保留的文件夹。然后打开 <code>chrome://extensions</code>（Edge 为 <code>edge://extensions</code>），开启<strong>开发者模式</strong>，点击<strong>加载已解压的扩展程序</strong>，选择解压出的文件夹。</p>
             </div>
           </li>
           <li>
@@ -104,7 +104,7 @@
           <li>
             <div class="doc-step-title">登录（推荐，也可以先不登）</div>
             <div class="doc-step-body">
-              <p>不注册也能用：直接开始标注，内容保存在本机（<strong>本地模式</strong>）。不过云同步、分享、快照等功能需要账号——注册免费（邮箱验证码即可），登录一次后账号会保存在本浏览器，脱机同样可用。</p>
+              <p>可以直接开始标注。不注册时，扩展会自动创建一个<strong>匿名账号</strong>：标注始终保存在本机，文档同步与分享可试用一段时间（目前 20 天，结束前几天会提醒你）。注册免费——邮箱验证码即可，也可用 Google/GitHub 一键登录；匿名期间的标注会自动归入你的正式账号。登录一次后账号保存在本浏览器，脱机同样可用。</p>
             </div>
           </li>
         </ol>
@@ -157,7 +157,7 @@
         <h2 class="docs-h2" id="control-panel">浮动控制面板</h2>
         <p>控制面板是 Sagitnote 的工具箱，悬浮在页面之上，包含：</p>
         <ul class="docs-list">
-          <li><strong>工具按钮</strong> — 箭头、旗帜、矩形框、图片矩形、页面截图、自由线条、文字批注、元素标记。</li>
+          <li><strong>工具按钮</strong> — 箭头、旗帜、矩形框、椭圆、页面截图、自由线条、文字批注、元素标记。</li>
           <li><strong>样式控制</strong> — 线宽、颜色与当前工具的样式。</li>
           <li><strong>浏览</strong> — 打开当前页面的标注列表。</li>
           <li><strong>💬 弹窗开关</strong> — 一键关闭页面上所有已打开的批注卡片。</li>
@@ -178,7 +178,7 @@
       <section class="docs-section">
         <h2 class="docs-h2" id="data-storage">数据存在哪里</h2>
         <ul class="docs-list">
-          <li><strong>本地优先</strong> — 标注首先保存在本机浏览器里，不依赖网络，离线可用。不登录也能标注（本地模式）；登录后数据再备份到你的账号。</li>
+          <li><strong>本地优先</strong> — 标注首先保存在本机浏览器里，不依赖网络，离线可用。不注册也能用（自动创建匿名账号）；登录后数据再备份到你的账号。</li>
           <li><strong>云同步</strong> — 登录后点击<strong>立即同步</strong>，或交给自动同步：标注备份到账号并在多设备间保持一致（免费版与 Pro 均可用）。</li>
           <li><strong>随时导出</strong> — 在更多菜单或标注管理器中，可把当前页面或整个标注库导出为文件备份。</li>
         </ul>
@@ -195,6 +195,11 @@
           <a class="docs-card" href="manager-page.html">
             <div class="docs-card-title">🗂 标注管理器</div>
             <div class="docs-card-desc">浏览、搜索、编辑、导出你的全部标注，同步与分享你的标注库。</div>
+            <div class="docs-card-go">阅读 →</div>
+          </a>
+          <a class="docs-card" href="site-publishing.html">
+            <div class="docs-card-title">🌐 发布本地网站</div>
+            <div class="docs-card-desc">把本机文件夹——一个小网站或 Markdown/Obsidian 笔记库——接入批注：你和协作者在页面上标注、讨论，再一条链接分享整站。</div>
             <div class="docs-card-go">阅读 →</div>
           </a>
         </div>
@@ -233,6 +238,6 @@
   <script src="../assets/docs-nav.js"></script>
   <script src="../assets/docs.js"></script>
   <!-- 直装包文件名的全站唯一定义处（install-zip.js），下载链接自动跟随 -->
-  <script src="../install-zip.js"></script>
+  <script src="../../install-zip.js"></script>
 </body>
 </html>

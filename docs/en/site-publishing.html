@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publishing a Local Site — Sagitnote Docs</title>
+  <meta name="description" content="Bring a folder on your computer — a small website or a Markdown/Obsidian vault — into Sagitnote to annotate: you and your collaborators highlight, annotate, and reply on its pages, then share the whole site with one link.">
+  <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/site-publishing.html">
+  <link rel="alternate" hreflang="en" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/site-publishing.html">
+  <link rel="alternate" hreflang="zh" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/site-publishing.html">
+  <link rel="alternate" hreflang="x-default" href="https://jiangwb123.github.io/sagitnote-docs/docs/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="docs-body" data-doc-id="site-publishing" data-doc-lang="en">
+
+  <header class="docs-topbar">
+    <div class="docs-topbar-inner">
+      <a class="docs-brand" href="../../index.html">
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="#12875F"/>
+          <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 24.8 Q38.6 25.4 39.2 58" stroke-width="4.8"/>
+            <path d="M15.8 48.2 L34.3 29.7" stroke-width="4"/>
+            <rect x="44.43" y="6" width="13.57" height="13.57" rx="1.2" stroke-width="4.4"/>
+          </g>
+          <polygon points="42.3,21.7 38.2,33.6 30.4,25.8" fill="#FFFFFF"/>
+        </svg>
+        <span>Sagitnote</span>
+        <span class="docs-brand-badge">Docs</span>
+      </a>
+      <nav class="docs-topbar-nav">
+        <a class="docs-topbar-link docs-topbar-link--home" href="../../index.html">Home</a>
+        <a class="docs-lang-switch" id="docsLangSwitch" href="../zh/">zh</a>
+        <button class="docs-menu-btn" id="docsMenuBtn" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar" id="docsSidebar">
+      <nav id="docsSidebarNav" aria-label="Docs navigation"></nav>
+    </aside>
+    <div class="docs-shade" id="docsShade"></div>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb">
+        <a href="index.html">Docs</a><span class="docs-crumb-sep">›</span><span>Sync &amp; sharing</span><span class="docs-crumb-sep">›</span><span class="docs-crumb-current">Publishing a Local Site</span>
+      </nav>
+
+      <header class="docs-page-head">
+        <h1 class="docs-page-title">Publishing a Local Site</h1>
+        <p class="docs-page-lede">Bring a folder on your computer — a small website or a Markdown/Obsidian vault — into Sagitnote so that you and your collaborators can <strong>highlight, annotate, and reply</strong> on its pages, then share the whole site with a single link.</p>
+      </header>
+
+      <div class="docs-noscript-nav">
+        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Page Screenshots</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="ai-agent-bridge.html">AI Agent Bridge (MCP)</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="site-publishing.html">Publishing a Local Site</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
+      </div>
+
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="about">What publishing a site does</h2>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p><strong>This is an annotation and collaboration feature, not a web hosting service.</strong> The point of publishing a site is to let your local HTML / Markdown files be highlighted and annotated like any web page, and shared with others for discussion — not to serve a website to the public. Share links are created manually, and nobody outside can reach the site before you create one; capabilities and quotas are designed around annotating and collaborating (see <a href="#limits">Limits</a> below).</p>
+          </div>
+        </div>
+        <p>Sagitnote can bring a folder from your computer into your account as a <strong>local site</strong> — a set of annotatable pages under your account. Publishing gives you two things:</p>
+        <ul class="docs-list">
+          <li>An <strong>owner address</strong> that only you can open (from the Annotation Manager). It behaves like any web page: all annotation tools work, and your marks are saved to your library.</li>
+          <li><strong>Share links</strong>, created by hand when you want them, that you can hand out. Visitors browse the whole site page by page, see your annotations, and can annotate and reply themselves — governed by the permissions you set, and updated in real time (see <a href="sharing-links.html">Sharing Links</a>).</li>
+        </ul>
+        <p>Two independent choices shape a site:</p>
+        <ul class="docs-list">
+          <li><strong>Content type</strong> — an <em>HTML folder</em> (publish the web pages in it as they are) or a <em>Markdown folder</em> (your <code class="docs-inline-code">.md</code> notes are published as pages, Obsidian syntax included).</li>
+          <li><strong>Publish mode</strong> — <em>Tunnel</em> (files stay on your computer and are served live from it) or <em>Hosted</em> (the whole folder is uploaded to the cloud and served from there).</li>
+        </ul>
+      </section>
+      <section class="docs-section">
+        <h2 class="docs-h2" id="requirements">Requirements</h2>
+        <ul class="docs-list">
+          <li><strong>Signed in</strong> — site publishing requires a <strong>registered account</strong> (not available on anonymous accounts) and must be included in your plan (see <a href="plans-and-limits.html">Plans &amp; Limits</a>). Free can have 1 tunnel site active at a time; Pro can have 3 tunnel + 3 hosted sites active.</li>
+          <li><strong>Tunnel mode</strong> additionally needs Chrome 116 or later (Edge and other Chromium browsers work too).</li>
+          <li><strong>Hosted mode</strong> needs a plan that includes hosted publishing and hosted storage; uploaded files count toward your cloud storage quota.</li>
+        </ul>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p>Not sure whether your plan includes it? Open the Annotation Manager → <strong>Features</strong> menu — the <strong>Local sites</strong> entry only appears (or explains what's missing) based on your plan.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="publish">Publishing a site</h2>
+        <ol class="doc-steps">
+          <li>
+            <div class="doc-step-title">Open the site manager</div>
+            <div class="doc-step-body"><p>In the Annotation Manager, open the <strong>Features</strong> menu → <strong>Local sites</strong>, then click <strong>Publish new site</strong>.</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">Pick content type and publish mode</div>
+            <div class="doc-step-body"><p>Choose <strong>HTML folder</strong> or <strong>Markdown folder</strong>, then <strong>Tunnel</strong> or <strong>Hosted</strong>. If your plan doesn't include hosted mode, that option is shown but disabled.</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">Choose the folder</div>
+            <div class="doc-step-body"><p>Pick the folder on your computer. <em>HTML folders</em> need at least one <code class="docs-inline-code">.html</code>/<code class="docs-inline-code">.htm</code> file in the folder root. <em>Markdown folders</em> are scanned recursively and you'll see a preview of the notes found (folders with more than 2,000 files can't be published). If this folder was published before, Sagitnote tells you and offers to keep using the existing site.</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">Fill in the details and publish</div>
+            <div class="doc-step-body"><p>Set a <strong>title</strong>, pick the <strong>index file</strong> (home page), and optionally add a <strong>local path note</strong> to remind you where the folder lives — the browser can't see the real path. Click <strong>Publish</strong>. For hosted mode you'll see a progress overlay while the folder is scanned, uploaded, and cleaned up.</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">Enable the site</div>
+            <div class="doc-step-body"><p>A new site starts <strong>paused</strong>. Click <strong>Enable now</strong> to bring it online — the number of simultaneously active sites depends on your plan (paused sites don't count). You can also enable it later from the site list.</p></div>
+          </li>
+        </ol>
+        <div class="docs-callout docs-callout--note">
+          <span class="docs-callout-icon">ℹ</span>
+          <div class="docs-callout-body">
+            <p>Creating sites is not limited — only <em>enabling</em> them counts against your plan's active-site limits. So you can prepare several sites and switch between them.</p>
+          </div>
+        </div>
+      </section>
+      <section class="docs-section">
+        <h2 class="docs-h2" id="tunnel">Tunnel mode — files stay on your computer</h2>
+        <p>In tunnel mode nothing is uploaded. The extension keeps a live connection to the Sagitnote server, and each visitor request is served straight from your folder — what visitors see always matches the files on your disk. Change a file and it's live immediately, no re-upload needed.</p>
+        <ul class="docs-list">
+          <li><strong>Your browser must stay open</strong> (and signed in). While the tunnel is down, visitors see an offline page instead of the site. Unexpected disconnects reconnect automatically within about a minute.</li>
+          <li><strong>One connection per account.</strong> If you sign in on another browser, that browser takes over the tunnel and the old one stays offline for a few minutes ("online on another browser").</li>
+          <li>Files up to <strong>10 MB</strong> are served; common web file types (HTML, CSS, JS, images, fonts, audio/video, PDF, Markdown and a few more) are supported. Links and asset paths starting with <code class="docs-inline-code">/</code> are rewritten automatically — but URLs your JavaScript builds at runtime are not.</li>
+          <li>Client-side routing note: refreshing a "pretty" route of a single-page app (e.g. <code class="docs-inline-code">/app/about</code> with no such file) returns 404. Hash routes (<code class="docs-inline-code">…/index.html#/about</code>) work, and each route keeps its own annotations.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="hosted">Hosted mode — upload to the cloud</h2>
+        <p>In hosted mode the whole folder is uploaded to cloud storage and served from there. Visitors can open the site at any time — <strong>your browser doesn't need to be running</strong>.</p>
+        <ul class="docs-list">
+          <li>Uploaded files count toward your plan's <strong>hosted storage</strong>, which is part of your overall cloud storage quota.</li>
+          <li><strong>Re-upload</strong> after changing files: the upload is incremental — unchanged files (same path and content hash) are skipped, and files you deleted locally are removed from the cloud copy.</li>
+          <li>Up to <strong>2,000 files</strong> per site; files over 10 MB are skipped (the previous cloud version is kept and you're told).</li>
+          <li>If the folder can't be fully scanned (unreadable subfolder, too deep), the upload aborts without touching the cloud copy — nothing is half-updated.</li>
+        </ul>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p>Choose hosted mode when recipients might open the link at any time — for example sending a client a review site. Use tunnel mode for quick local previews or when the files must not leave your machine.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="markdown">Markdown folders (Obsidian-friendly)</h2>
+        <p>Publishing a Markdown folder turns your notes into web pages. Every <code class="docs-inline-code">.md</code> file gets a <code class="docs-inline-code">.html</code> address (<code class="docs-inline-code">/notes/Foo.md</code> → <code class="docs-inline-code">/notes/Foo.html</code>); a real <code class="docs-inline-code">.html</code> file with the same name wins. Only Markdown-type sites convert <code class="docs-inline-code">.md</code> — HTML-type sites serve files as they are.</p>
+        <ul class="docs-list">
+          <li><strong>Wikilinks</strong> — <code class="docs-inline-code">[[Note]]</code>, <code class="docs-inline-code">[[Note#Heading]]</code> and <code class="docs-inline-code">[[Note#^block]]</code> become real links. Unresolved links stay as plain text.</li>
+          <li><strong>Embeds</strong> — <code class="docs-inline-code">![[image.png|600]]</code>, <code class="docs-inline-code">![[Note]]</code> and <code class="docs-inline-code">![[Note#Heading]]</code> (embedded pages don't nest deeper than 3 levels), plus media and PDF embeds.</li>
+          <li><strong>Callouts</strong> (including foldable ones), <code class="docs-inline-code">==highlights==</code>, <code class="docs-inline-code">#tags</code>, <code class="docs-inline-code">%%comments%%</code> (hidden) and <strong>KaTeX math</strong> are rendered. Mermaid diagrams currently show as code blocks.</li>
+          <li><strong>YAML frontmatter</strong> is stripped; page titles prefer frontmatter, then the first H1, then the file name.</li>
+          <li><strong>Listing pages</strong> — a folder without a home page gets an automatically generated index page: a list of its notes and subfolders (with page-count badges) and a breadcrumb. These listing pages are generated on the fly — they are not files in your folder and are never written back to it. The wizard and the site card mark the chosen home page as <em>(auto-generated)</em>.</li>
+        </ul>
+        <p>Home page candidates, in order: a real <code class="docs-inline-code">index.html</code>, then <code class="docs-inline-code">index.md</code>, then <code class="docs-inline-code">README.md</code>, then the auto-generated index page.</p>
+        <p><strong>Obsidian Canvas:</strong> <code class="docs-inline-code">.canvas</code> files are published as a same-named <code class="docs-inline-code">.html</code> page (<code class="docs-inline-code">/Board.canvas</code> → <code class="docs-inline-code">/Board.html</code>). The published page shows a scrollable canvas with every node type — text (rendered as Markdown), embedded notes, images and nested canvases, external links, and groups with Obsidian's preset colors — plus SVG connector lines with arrows and labels. A real <code class="docs-inline-code">.html</code> or <code class="docs-inline-code">.md</code> file with the same name wins; the original <code class="docs-inline-code">.canvas</code> file itself is never published or uploaded.</p>
+        <p><strong>Source-position anchors:</strong> every block and list item on a published Markdown page knows where it came from — the source file and its absolute line number (frontmatter included). When you run <em>Generate Modification Prompts</em> from the panel's More menu, each annotation is listed with its source file and line, and the prompt asks the AI to edit your source files instead of the web page — fix the note in Obsidian, republish, done. The same positions are available to AI tools via the <a href="ai-agent-bridge.html">AI Agent Bridge</a>.</p>
+      </section>
+      <section class="docs-section">
+        <h2 class="docs-h2" id="manage">Managing your sites</h2>
+        <p>The <strong>Local sites</strong> dialog in the Annotation Manager lists every published site as a card: its status, publish mode (Tunnel/Hosted) and content type (HTML/Markdown) badges, folder name, index file, creation date, your path note, and — for hosted sites — how many files are uploaded and their total size. A summary line shows how many sites are active against your plan's limits.</p>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Online</td><td>Tunnel connected — visitors can browse the site.</td></tr>
+              <tr><td>Connecting / Reconnecting</td><td>The tunnel is being established or re-established.</td></tr>
+              <tr><td>Offline</td><td>The tunnel is down; visitors see an offline page.</td></tr>
+              <tr><td>Online on another browser</td><td>Another signed-in browser currently holds the tunnel.</td></tr>
+              <tr><td>Needs re-auth</td><td>The folder's access permission was reset (e.g. after reloading the extension). Click <strong>Re-authorize</strong> (tunnel) or <strong>Re-upload</strong> (hosted) and grant access again.</td></tr>
+              <tr><td>Folder missing</td><td>The folder was moved, renamed or deleted. Relink it with <strong>Choose folder again</strong>.</td></tr>
+              <tr><td>Folder not linked</td><td>This site wasn't published from this browser (new device or after reinstalling). Link the folder with <strong>Choose folder again</strong>.</td></tr>
+              <tr><td>Paused</td><td>The site is turned off (see below).</td></tr>
+              <tr><td>Expired</td><td>Your plan's site period ended (e.g. after a subscription expired).</td></tr>
+              <tr><td>Needs Chrome 116+</td><td>The browser can't keep a tunnel online.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Card actions: <strong>Open page</strong> · <strong>Share site</strong> · <strong>Pause</strong>/<strong>Enable</strong> · <strong>Edit</strong> (title, index file, path note) · <strong>Re-authorize</strong> / <strong>Re-upload</strong> · <strong>Choose folder again</strong> · <strong>Delete</strong>.</p>
+        <ul class="docs-list">
+          <li><strong>Pause = the whole site is off.</strong> Even your own owner address shows "site paused" while paused, and new share links can't be created. Management operations (edit, re-upload, delete) still work.</li>
+          <li><strong>Delete</strong> stops the site's links immediately. Visitor annotations and replies are kept; hosted storage is freed.</li>
+          <li><strong>One live connection per account.</strong> If the live connection is taken over by another signed-in browser, this browser stays offline (regular annotation sync is unaffected — only the real-time channel pauses) and the status shows <em>Online on another browser</em>. To move the live connection back to this browser, open the <strong>Local sites</strong> dialog and click <strong>Take over on this device</strong> by the tunnel status — the other device then goes offline.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="share">Sharing a site with visitors</h2>
+        <p>Click <strong>Share site</strong> on a site card (or on the wizard's completion page). The dialog is the same one used for document shares: pick permissions — <strong>view / annotate / reply / edit others' annotations</strong> — add an optional password, and choose an expiry. Your site's share links are listed at the bottom (copy, open, edit, regenerate, disable).</p>
+        <ul class="docs-list">
+          <li>Visitors open a <code class="docs-inline-code">/share/{code}</code> link (optionally pointing at a specific page of the site) and can navigate the whole site from there. Annotations belong to each page — your marks on the home page don't appear on the about page and vice versa.</li>
+          <li>A visitor's identity is <strong>site-wide</strong>: the nickname they pick works on every page and every share link of that site.</li>
+          <li>Site shares count against your plan's <strong>active shares</strong> limit and appear in <strong>Shares</strong> in the Features menu. Creating a share doesn't require the tunnel to be online — but of course visitors can only read pages while a tunnel site is online.</li>
+          <li>Changes — annotations, replies, deletions, by visitors and by you — appear on everyone's open pages in near real time (see <a href="sharing-links.html">Sharing Links</a>).</li>
+        </ul>
+        <p>Your owner address is only for you: <strong>Open page</strong> writes a short-lived browser cookie (one hour, automatically renewed while you keep site pages open) and opens the site in a new tab. Pasting the address into a browser without that session only shows a "publisher only" page.</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="limits">Limits</h2>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead><tr><th>Item</th><th>Limit</th></tr></thead>
+            <tbody>
+              <tr><td>Availability</td><td>A registered account (not available on anonymous accounts) on a plan with Local Site Publishing. Free is tunnel mode only; Pro includes both tunnel and hosted modes.</td></tr>
+              <tr><td>Simultaneously active tunnel sites</td><td>Free: 1; Pro: 3</td></tr>
+              <tr><td>Simultaneously active hosted sites</td><td>Free: not available; Pro: 3</td></tr>
+              <tr><td>Hosted storage</td><td>Free: not available; Pro: 512 MB — part of your overall cloud storage quota</td></tr>
+              <tr><td>Files per site</td><td>2,000 (enforced when publishing Markdown folders and uploading hosted sites)</td></tr>
+              <tr><td>Single file size</td><td>10 MB (tunnel: not served; hosted: skipped on upload)</td></tr>
+              <tr><td>Creating sites</td><td>Unlimited — only enabling counts against the active-site limits</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+
+      <nav class="docs-pager">
+        <div class="docs-pager-prev"><a href="sharing-links.html"><span class="docs-pager-label">Previous</span><span class="docs-pager-title">← Sharing Links</span></a></div>
+        <div class="docs-pager-next"><a href="plans-and-limits.html"><span class="docs-pager-label">Next</span><span class="docs-pager-title">Plans &amp; Limits →</span></a></div>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" id="docsToc">
+      <div class="docs-toc-title">On this page</div>
+      <div id="docsTocList"></div>
+    </aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>© 2026 Sagitnote</span>
+      <div class="docs-footer-links">
+        <a href="../../index.html">Home</a>
+        <a href="../../privacy-policy.html">Privacy Policy</a>
+        <a href="../../terms-of-service.html">Terms of Service</a>
+        <a href="mailto:service@webnoteshub.com">service@webnoteshub.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/docs-nav.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

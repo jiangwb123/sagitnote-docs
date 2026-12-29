@@ -71,11 +71,11 @@
         <p>Sagitnote adds an annotation layer on top of the web pages you already read. Everything works in place: you never have to leave the page to mark it up.</p>
         <ul class="docs-list">
           <li><strong>Text highlights</strong> — mark any sentence in six colors, with fill, border, underline, wavy, or text-color styles, and attach a note.</li>
-          <li><strong>Drawing tools</strong> — arrows, rectangle frames, freehand lines, flags, and text notes pinned anywhere on the page.</li>
-          <li><strong>Screenshots</strong> — capture the whole page or a region as an image annotation.</li>
+          <li><strong>Drawing tools</strong> — arrows, rectangle frames, ellipses, freehand lines, flags, and text notes pinned anywhere on the page.</li>
+          <li><strong>Screenshots</strong> — capture the whole page or a region as a screenshot annotation.</li>
           <li><strong>Element marks</strong> — bookmark a whole element such as a button, image, or link.</li>
           <li><strong>Annotation Manager</strong> — every annotation is collected into a single library with folders, search, editing, and export.</li>
-          <li><strong>Cloud sync &amp; sharing</strong> — keep annotations in sync across devices and share them with others (the free plan is subject to daily creation caps).</li>
+          <li><strong>Cloud sync &amp; sharing</strong> — keep annotations in sync across devices and share them with others; changes on shared pages appear live (the free plan is subject to daily creation caps).</li>
         </ul>
       </section>
 
@@ -86,7 +86,7 @@
             <div class="doc-step-title">Install the extension</div>
             <div class="doc-step-body">
               <p><strong>Recommended: one-click install from the official store</strong> — the <a href="https://chromewebstore.google.com/detail/sagitnote/llajphjgjgmplakjdjoaghojmgogghic" target="_blank" rel="noopener">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/nkepoeakeihkniefgjeofdfhmfmdaedd" target="_blank" rel="noopener">Edge Add-ons</a>. Updates are applied automatically. You can also start from the install buttons on the <a href="../../index.html">Sagitnote homepage</a>.</p>
-              <p>You can also load the direct-install package manually: <a href="/downloads/sagitnote-1.0.2-web.zip" download data-install-zip>download the Sagitnote package (.zip)</a> and unzip it into a folder you keep long-term. Then open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>), turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the unzipped folder.</p>
+              <p>You can also load the direct-install package manually: <a href="/downloads/sagitnote-1.1.4-web.zip" download data-install-zip>download the Sagitnote direct-install package (.zip)</a> and unzip it into a folder you keep long-term. Then open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>), turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the unzipped folder.</p>
             </div>
           </li>
           <li>
@@ -104,7 +104,7 @@
           <li>
             <div class="doc-step-title">Sign in (recommended, but optional)</div>
             <div class="doc-step-body">
-              <p>You can start annotating right away without an account — everything is saved on this device (<strong>local mode</strong>). Cloud sync, sharing, and snapshots do need an account: registration is free (just an email verification code), and after signing in once your account stays in this browser and works offline too.</p>
+              <p>You can start annotating right away. Without signing up, the extension quietly creates an <strong>anonymous account</strong> for you: annotation always saves locally, and document sync &amp; sharing work for a trial period (currently 20 days, with a reminder a few days before it ends). Registration is free — just an email verification code, or one click with Google/GitHub — and everything you made while anonymous moves into your new account automatically. After signing in once, your account stays in this browser and works offline too.</p>
             </div>
           </li>
         </ol>
@@ -157,7 +157,7 @@
         <h2 class="docs-h2" id="control-panel">The floating control panel</h2>
         <p>The control panel is Sagitnote's toolbox. It sits on top of the page and contains everything you need:</p>
         <ul class="docs-list">
-          <li><strong>Tool buttons</strong> — arrow, flag, rectangle frame, image rectangle, page screenshot, freehand line, text note, and element mark.</li>
+          <li><strong>Tool buttons</strong> — arrow, flag, rectangle frame, ellipse, page screenshot, freehand line, text note, and element mark.</li>
           <li><strong>Style controls</strong> — line width, color, and style for the active tool.</li>
           <li><strong>Browse</strong> — open the list of annotations on the current page.</li>
           <li><strong>Popups toggle</strong> — close every open annotation popup on the page at once.</li>
@@ -178,7 +178,7 @@
       <section class="docs-section">
         <h2 class="docs-h2" id="data-storage">Where your data lives</h2>
         <ul class="docs-list">
-          <li><strong>Local first</strong> — annotations are saved in this browser first, no network required; they keep working offline. You can annotate without signing in (local mode); once you sign in, your data is also backed up to your account.</li>
+          <li><strong>Local first</strong> — annotations are saved in this browser first, no network required; they keep working offline. You can use Sagitnote without registering (an anonymous account is created automatically); once you sign in, your data is also backed up to your account.</li>
           <li><strong>Cloud sync</strong> — after signing in, press <strong>Sync now</strong> or let auto-sync run: annotations are backed up and kept consistent across devices (available on both Free and Pro).</li>
           <li><strong>Export anytime</strong> — export the current page or your whole library as a file backup from the More menu or the Annotation Manager.</li>
         </ul>
@@ -195,6 +195,11 @@
           <a class="docs-card" href="manager-page.html">
             <div class="docs-card-title">🗂 Annotation Manager</div>
             <div class="docs-card-desc">Browse, search, edit, and export everything you have annotated. Sync and share your library.</div>
+            <div class="docs-card-go">Read →</div>
+          </a>
+          <a class="docs-card" href="site-publishing.html">
+            <div class="docs-card-title">🌐 Publishing a Local Site</div>
+            <div class="docs-card-desc">Bring a folder on your computer — a small website or a Markdown/Obsidian vault — into annotation: you and your collaborators mark up and discuss its pages, then share the whole site with one link.</div>
             <div class="docs-card-go">Read →</div>
           </a>
         </div>
@@ -233,6 +238,6 @@
   <script src="../assets/docs-nav.js"></script>
   <script src="../assets/docs.js"></script>
   <!-- Direct-install zip filename: single source of truth (install-zip.js) -->
-  <script src="../install-zip.js"></script>
+  <script src="../../install-zip.js"></script>
 </body>
 </html>

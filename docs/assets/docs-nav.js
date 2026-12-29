@@ -38,9 +38,10 @@ var WPZL_DOCS_NAV = [
     group: { en: 'Going Deeper', zh: '标注进阶' },
     items: [
       { id: 'text-highlights', title: { en: 'Text Highlights', zh: '文本高亮' }, href: { en: 'text-highlights.html', zh: 'text-highlights.html' }, draft: false },
-      { id: 'screenshots-and-image-rects', title: { en: 'Screenshots & Image Rectangles', zh: '截图与图片矩形' }, href: { en: 'screenshots-and-image-rects.html', zh: 'screenshots-and-image-rects.html' }, draft: false },
+      { id: 'screenshots-and-image-rects', title: { en: 'Page Screenshots', zh: '页面截图' }, href: { en: 'screenshots-and-image-rects.html', zh: 'screenshots-and-image-rects.html' }, draft: false },
       { id: 'element-marks-and-frames', title: { en: 'Element Marks & Embedded Frames', zh: '元素标记与内嵌区域' }, href: { en: 'element-marks-and-frames.html', zh: 'element-marks-and-frames.html' }, draft: false },
-      { id: 'keyboard-shortcuts', title: { en: 'Keyboard Shortcuts', zh: '快捷键' }, href: { en: 'keyboard-shortcuts.html', zh: 'keyboard-shortcuts.html' }, draft: false }
+      { id: 'keyboard-shortcuts', title: { en: 'Keyboard Shortcuts', zh: '快捷键' }, href: { en: 'keyboard-shortcuts.html', zh: 'keyboard-shortcuts.html' }, draft: false },
+      { id: 'ai-agent-bridge', title: { en: 'AI Agent Bridge (MCP)', zh: 'AI 智能体桥（MCP）' }, href: { en: 'ai-agent-bridge.html', zh: 'ai-agent-bridge.html' }, draft: false }
     ]
   },
   {
@@ -55,6 +56,7 @@ var WPZL_DOCS_NAV = [
     items: [
       { id: 'cloud-sync', title: { en: 'Cloud Sync', zh: '云同步' }, href: { en: 'cloud-sync.html', zh: 'cloud-sync.html' }, draft: false },
       { id: 'sharing-links', title: { en: 'Sharing Links', zh: '分享链接' }, href: { en: 'sharing-links.html', zh: 'sharing-links.html' }, draft: false },
+      { id: 'site-publishing', title: { en: 'Publishing a Local Site', zh: '发布本地网站' }, href: { en: 'site-publishing.html', zh: 'site-publishing.html' }, draft: false },
       { id: 'plans-and-limits', title: { en: 'Plans & Limits', zh: '版本与限额' }, href: { en: 'plans-and-limits.html', zh: 'plans-and-limits.html' }, draft: false }
     ]
   },

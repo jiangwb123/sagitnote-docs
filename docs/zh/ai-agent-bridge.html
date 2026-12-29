@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 智能体桥（MCP） — Sagitnote 帮助文档</title>
+  <meta name="description" content="把 Claude Code、Cursor 等 MCP 兼容的 AI 助手接入你的 Sagitnote 标注：开启智能体桥、创建访问密钥，了解智能体能做什么。">
+  <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/ai-agent-bridge.html">
+  <link rel="alternate" hreflang="en" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/ai-agent-bridge.html">
+  <link rel="alternate" hreflang="zh" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/ai-agent-bridge.html">
+  <link rel="alternate" hreflang="x-default" href="https://jiangwb123.github.io/sagitnote-docs/docs/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="docs-body" data-doc-id="ai-agent-bridge" data-doc-lang="zh">
+
+  <header class="docs-topbar">
+    <div class="docs-topbar-inner">
+      <a class="docs-brand" href="../../index.html">
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="#12875F"/>
+          <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 24.8 Q38.6 25.4 39.2 58" stroke-width="4.8"/>
+            <path d="M15.8 48.2 L34.3 29.7" stroke-width="4"/>
+            <rect x="44.43" y="6" width="13.57" height="13.57" rx="1.2" stroke-width="4.4"/>
+          </g>
+          <polygon points="42.3,21.7 38.2,33.6 30.4,25.8" fill="#FFFFFF"/>
+        </svg>
+        <span>Sagitnote</span>
+        <span class="docs-brand-badge">Docs</span>
+      </a>
+      <nav class="docs-topbar-nav">
+        <a class="docs-topbar-link docs-topbar-link--home" href="../../index.html">首页</a>
+        <a class="docs-lang-switch" id="docsLangSwitch" href="../en/">English</a>
+        <button class="docs-menu-btn" id="docsMenuBtn" aria-label="打开导航">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar" id="docsSidebar">
+      <nav id="docsSidebarNav" aria-label="文档导航"></nav>
+    </aside>
+    <div class="docs-shade" id="docsShade"></div>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb">
+        <a href="index.html">帮助文档</a><span class="docs-crumb-sep">›</span><span>标注进阶</span><span class="docs-crumb-sep">›</span><span class="docs-crumb-current">AI 智能体桥（MCP）</span>
+      </nav>
+
+      <header class="docs-page-head">
+        <h1 class="docs-page-title">AI 智能体桥（MCP）</h1>
+        <p class="docs-page-lede">把 MCP 兼容的 AI 助手——Claude Code、Cursor 等智能体工具——接入你自己的标注库：让它们读取标注、截图，甚至替你在网页上做标注，一切尽在你的掌控之下。</p>
+      </header>
+
+      <div class="docs-noscript-nav">
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+      </div>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="overview">它是什么</h2>
+        <p>AI 智能体桥把 Sagitnote 变成一个 MCP（Model Context Protocol，模型上下文协议）服务器。开启后，你接入的 AI 工具——比如 Claude Code 或 Cursor——可以通过个人 API 密钥与你的标注协作：</p>
+        <ul class="docs-list">
+          <li>列出页面：你当前打开的标签页，或整个有标注的页面库（页面没打开也行）</li>
+          <li>读取一页上的全部标注——选中文本、批注、回复、颜色、状态——页面打开时还能拿到元素细节</li>
+          <li>在你的浏览器里打开页面、读取内容大纲、定位可见元素</li>
+          <li>替你创建标注（文本高亮与元素轮廓，可带批注）</li>
+          <li>把标注区域的截图保存到你自己的设备</li>
+          <li>以「AI 助手」身份回复某条标注、修改标注颜色、留存自己的操作记录</li>
+        </ul>
+        <p>智能体桥<strong>默认关闭</strong>。是否开启、创建哪些密钥、接入哪些 AI 工具，全部由你决定。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="requirements">使用条件</h2>
+        <ul class="docs-list">
+          <li><strong>注册账号</strong>——匿名账号无法使用智能体桥</li>
+          <li>Chrome 或 Edge <strong>116 及以上</strong></li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="enable">开启智能体桥</h2>
+        <ol class="doc-steps">
+          <li>打开扩展的<strong>设置页</strong>，找到<strong>AI 智能体桥（MCP）</strong>分节。</li>
+          <li>打开<strong>启用智能体桥</strong>开关。</li>
+          <li>查看连接状态行。变为<em>已连接</em>即生效；其他状态（<em>需要登录</em>、<em>浏览器不支持（需 Chrome/Edge 116+）</em>、<em>服务端拒绝</em>）会说明缺什么。</li>
+        </ol>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="keys">访问密钥</h2>
+        <p>每个 AI 工具各配一把密钥。在设置页的<strong>访问密钥</strong>区：</p>
+        <ol class="doc-steps">
+          <li>填写密钥<strong>名称</strong>（例如「我的 Claude Code」），点击<strong>创建密钥</strong>。</li>
+          <li>会生成一把以 <code class="docs-inline-code">wpz_</code> 开头的密钥。<strong>请立即复制保存</strong>——关闭后无法再次查看，之后只显示前缀。</li>
+          <li>把密钥粘贴进 AI 工具的 MCP 配置（见下一节）。</li>
+        </ol>
+        <p>最多同时保留 <strong>10 把未吊销密钥</strong>。每行提供：</p>
+        <ul class="docs-list">
+          <li><strong>吊销</strong>——密钥立即失效</li>
+          <li><strong>重新激活</strong>——已吊销的密钥恢复有效（还是原来那串密钥，不会生成新的）</li>
+          <li><strong>删除</strong>——把已吊销的行从列表中彻底移除</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="connect">连接你的 AI 工具</h2>
+        <p>设置页会给出一段现成的配置。把它加进 MCP 客户端的配置文件——例如 Claude Code 的 <code class="docs-inline-code">.mcp.json</code>——并把占位符换成你创建的密钥：</p>
+        <div class="docs-code-block"><pre><code>{
+  "mcpServers": {
+    "sagitnote": {
+      "type": "http",
+      "url": "https://app.webnoteshub.com/mcp",
+      "headers": {
+        "Authorization": "Bearer wpz_PASTE_KEY_HERE"
+      }
+    }
+  }
+}</code></pre></div>
+        <p>任何支持 HTTP 传输的 MCP 兼容客户端都能用——不限于特定工具。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="tools">智能体能做什么</h2>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead><tr><th>工具</th><th>用途</th></tr></thead>
+            <tbody>
+              <tr><td><code>list_open_pages</code></td><td>列出你浏览器当前打开的页面（默认只列有标注的标签页；追踪参数会被剔除）</td></tr>
+              <tr><td><code>list_site_pages</code></td><td>列出账号下所有有标注的页面——页面没打开也能用——带每页标注数与最近标注时间</td></tr>
+              <tr><td><code>get_page_marks</code></td><td>读取一页的全部标注；页面打开时还返回元素细节（选择器、文本、位置），让智能体精确定位</td></tr>
+              <tr><td><code>open_page</code></td><td>在你的浏览器新标签页打开 URL 并等待加载（限频：每分钟 10 次，智能体已开标签页上限 8）</td></tr>
+              <tr><td><code>read_page</code></td><td>读取已打开页面的内容大纲——标题与文本块，每块带引用编号</td></tr>
+              <tr><td><code>find_elements</code></td><td>列出已打开页面的可见元素（图片、可交互控件、文本），带引用与位置</td></tr>
+              <tr><td><code>create_marks</code></td><td>在已打开页面上创建标注——文本高亮与元素轮廓，可带批注；单次最多 20 条</td></tr>
+              <tr><td><code>request_screenshot</code></td><td>把某条标注区域的截图保存到你的设备，返回文件名与所在文件夹</td></tr>
+              <tr><td><code>reply_to_mark</code></td><td>以「AI 助手」身份回复某条标注（可同时设置其状态）</td></tr>
+              <tr><td><code>set_mark_color</code></td><td>修改标注颜色——同步到你所有设备</td></tr>
+              <tr><td><code>get_mark_updates</code></td><td>智能体自己的操作记录：回复过、改过色、置过状态的标注及时间</td></tr>
+              <tr><td><code>wait_for_new_marks</code></td><td>等待你新增或修改标注，智能体可以边标注边跟进</td></tr>
+              <tr><td><code>generate_page_prompt</code></td><td>与面板手动按钮同款的「页面修改提示词」，可直接交给人工或其他 AI</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>典型工作流：智能体列出你的页面、读取一页的标注、完成你要的修改（改代码，或直接改页面），然后对每条标注回复或改成「已完成」颜色——再等你下一轮标注。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="safety">安全与隐私</h2>
+        <ul class="docs-list">
+          <li><strong>只能碰你自己的数据。</strong>所有请求都在你自己的账号内执行——接入的智能体永远看不到其他用户的标注。在你分享的页面上，它们能看到你自己的标记和协作者的标记（带昵称）。</li>
+          <li><strong>密钥只存哈希。</strong>服务端只保存每把密钥的 SHA-256 哈希；明文只在创建时出现一次。随时吊销，立即失效。</li>
+          <li><strong>智能体会自报家门。</strong>AI 助手读取页面或在页面上创建标注时，页面会显示提示——没有静默的后台操作。</li>
+          <li><strong>写入受约束。</strong>单次请求最多 20 条标注，且只在扩展自动放行的短暂写窗内执行。修改或删除你已有的标注仍需要你的真实操作，智能体桥也遵守你按页面/站点设置的标注开关。</li>
+          <li><strong>截图不出你的设备。</strong>保存在浏览器下载目录的 <code class="docs-inline-code">Sagitnote/</code> 子文件夹（或你在设置里选的文件夹），不经过我们的服务器上传。</li>
+          <li><strong>哪些数据会离开你的账号。</strong>接入某个 AI 工具后，有标注页面的网址与标题、标注文字会发送给该工具的服务商——这是这类工具的工作方式决定的，接哪些工具、信哪些密钥由你选择。</li>
+        </ul>
+        <div class="docs-callout docs-callout--note">
+          <span class="docs-callout-icon">ℹ</span>
+          <div class="docs-callout-body">
+            <div class="docs-callout-title">截图与 downloads 权限</div>
+            <p>区域截图直接写入固定子文件夹（而不是每次都让你选保存位置），这正是扩展申请浏览器 <em>downloads</em> 权限的原因。它只用于在本地写入这些截图文件——扩展从不读取、修改或删除其他文件，也不会自动上传任何内容。</p>
+          </div>
+        </div>
+      </section>
+
+
+      <nav class="docs-pager">
+        <div class="docs-pager-prev"><a href="keyboard-shortcuts.html"><span class="docs-pager-label">上一篇</span><span class="docs-pager-title">← 快捷键</span></a></div>
+        <div class="docs-pager-next"><a href="folders-and-favorites.html"><span class="docs-pager-label">下一篇</span><span class="docs-pager-title">文件夹与收藏 →</span></a></div>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" id="docsToc">
+      <div class="docs-toc-title">本页目录</div>
+      <div id="docsTocList"></div>
+    </aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>© 2026 Sagitnote</span>
+      <div class="docs-footer-links">
+        <a href="../../index.html">首页</a>
+        <a href="../../privacy-policy-zh.html">隐私政策</a>
+        <a href="../../terms-of-service-zh.html">服务条款</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.jiangwb123/sagitnote" rel="noopener">Listed on Glama</a>
+        <a href="mailto:service@webnoteshub.com">service@webnoteshub.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/docs-nav.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

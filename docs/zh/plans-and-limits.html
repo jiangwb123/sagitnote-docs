@@ -57,7 +57,7 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">截图与图片矩形</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
       </div>
 
       
@@ -70,7 +70,7 @@
               <tr><td>网页标注（10 种工具与高亮）</td><td>✓</td><td>✓</td></tr>
               <tr><td>标注管理器、文件夹、收藏、标签</td><td>✓</td><td>✓</td></tr>
               <tr><td>云同步（多设备）</td><td>✓（受每日新建限额约束）</td><td>✓（每日新建额度更高）</td></tr>
-              <tr><td>分享链接与协作</td><td>✓</td><td>✓</td></tr>
+              <tr><td>分享链接与协作（分享页实时更新）</td><td>✓</td><td>✓</td></tr>
               <tr><td>图片上云（图片跨设备）</td><td>✓</td><td>✓</td></tr>
               <tr><td>标注总量（账号合计）</td><td>50,000 条</td><td>1,000,000 条</td></tr>
               <tr><td>每日新建标注</td><td>100 条</td><td>2,000 条</td></tr>
@@ -83,7 +83,11 @@
               <tr><td>单个快照大小</td><td>最高 500 万字符</td><td>最高 500 万字符</td></tr>
               <tr><td>活跃分享数（账号合计）</td><td>3 个</td><td>200 个</td></tr>
               <tr><td>分享页回复池（每页）</td><td>20 条</td><td>200 条</td></tr>
+              <tr><td>分享页来源与风险提醒条幅</td><td>显示（匿名账号亦同）</td><td>默认不显示（仍受合规与举报约束）</td></tr>
               <tr><td>导出格式</td><td>JSON / CSV / Markdown</td><td>JSON / CSV / Markdown / HTML</td></tr>
+              <tr><td>本地文件夹批注协作（接入为可标注站点）——同时激活的隧道站点</td><td>1 个（仅隧道模式）</td><td>3</td></tr>
+              <tr><td>本地文件夹批注协作——同时激活的托管站点</td><td>—</td><td>3</td></tr>
+              <tr><td>托管站点存储（占云存储池额度）</td><td>—</td><td>512 MB</td></tr>
             </tbody>
           </table>
         </div>
@@ -91,15 +95,15 @@
         <div class="docs-callout docs-callout--note">
           <span class="docs-callout-icon">ℹ</span>
           <div class="docs-callout-body">
-            <div class="docs-callout-title">不登录也能用（本地模式）</div>
-            <p>未登录即可标注，数据只保存在本机：限额同免费版（每日新建 100 条、总量 5 万等），但没有云同步、分享、快照与图片上云——换设备或清浏览器数据前记得先导出。登录免费账号后即开通云同步与分享。</p>
+            <div class="docs-callout-title">还没有账号？会自动分配一个匿名账号（仅限单机使用）</div>
+            <p>不注册也能用：首次使用时扩展会自动创建匿名账号，标注限额与免费版相同，但<strong>不能发布站点</strong>（站点发布需注册免费账号）。匿名账号<strong>无法使用跨设备云同步功能、仅限单机使用</strong>，文档「页面标记」与分享仅在试用期内可用（目前为 20 天，到期前几天会显示提醒）。请注意：如果匿名账号连续<strong>超过 20 天未使用</strong>，服务端可能根据系统磁盘情况直接清除保存在服务端的数据（主要是已创建的分享与已同步的自建文档等）；本地网页标记因不会自动同步至服务端，不受服务端清除影响。建议尽量注册免费正式账号——即可解锁跨设备云同步、快照、图片上云与站点发布，你之前创建的内容会自动归入新账号。</p>
           </div>
         </div>
       </section>
 
       <section class="docs-section">
         <h2 class="docs-h2" id="usage">查看用量</h2>
-        <p>点管理器顶栏自己的名字：用户面板会显示标注数、文档数相对套餐限额的用量，以及<strong>云存储</strong>用量条（图片、快照、文档三桶共用）。</p>
+        <p>点管理器顶栏自己的名字：用户面板会显示标注数、文档数相对套餐限额的用量，以及<strong>云存储</strong>用量条（图片、快照、文档与托管站点共用）。</p>
       </section>
 
       <section class="docs-section">
@@ -113,12 +117,12 @@
 
       <section class="docs-section">
         <h2 class="docs-h2" id="upgrade">升级</h2>
-        <p>点击管理器顶栏的<strong>Go Pro</strong>、面板更多菜单/弹窗里的<strong>升级 Pro</strong>，或任意升级提示即可进入升级面板。面板会显示当前套餐、可购买的产品（含价格与时长）以及加购预览（再次购买的时长会叠加到现有到期时间之后）。支付在收银页完成；订单（含 14 天退款期）在管理器的<strong>我的订单</strong>中查看。</p>
+        <p>点击管理器顶栏的<strong>Go Pro</strong>、面板更多菜单/弹窗里的<strong>升级 Pro</strong>，或任意升级提示即可进入升级面板。面板会显示当前套餐、可购买的产品（含价格与时长）以及加购预览（再次购买的时长会叠加到现有到期时间之后）。支付在收银页完成；订单（含 14 天退款期）在管理器的<strong>我的订单</strong>中查看。所有用户均可在支付后 14 天内申请退款（审核制）；欧盟 / 欧洲经济区及英国消费者依法另享 14 天无条件撤回权，无需理由、无需审核。详见<a href="../../terms-of-service-zh.html" target="_blank" rel="noopener">服务条款</a>§5.3。</p>
       </section>
 
 
       <nav class="docs-pager">
-        <div class="docs-pager-prev"><a href="sharing-links.html"><span class="docs-pager-label">上一篇</span><span class="docs-pager-title">← 分享链接</span></a></div>
+        <div class="docs-pager-prev"><a href="site-publishing.html"><span class="docs-pager-label">上一篇</span><span class="docs-pager-title">← 发布本地网站</span></a></div>
         <div class="docs-pager-next"><a href="own-documents.html"><span class="docs-pager-label">下一篇</span><span class="docs-pager-title">自建文档 →</span></a></div>
       </nav>
     </main>

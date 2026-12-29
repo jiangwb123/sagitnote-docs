@@ -8,7 +8,7 @@
 // The path is computed page-relative, so it works both at the
 // site root and under /docs/<lang>/ subdirectories.
 (function () {
-  var ZIP = 'downloads/sagitnote-1.1.3-web.zip';
+  var ZIP = 'downloads/sagitnote-2.0.1-web.zip';
   var prefix = /\/docs\/(en|zh)\//.test(location.pathname) ? '../../' : '';
   window.SAGITNOTE_INSTALL_ZIP = prefix + ZIP;
 

@@ -57,13 +57,14 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Screenshots &amp; Image Rectangles</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
+        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Page Screenshots</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="ai-agent-bridge.html">AI Agent Bridge (MCP)</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="site-publishing.html">Publishing a Local Site</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
       </div>
 
       
       <section class="docs-section">
         <h2 class="docs-h2" id="how">How sync works</h2>
         <p>Cloud sync is enabled by default on every registered account. Everything you annotate — pages, folders, annotations, tags, documents, and snapshots — is backed up to your account. Sign in with the same account on another device and your library comes over; new changes flow both ways automatically.</p>
+        <p>Anonymous accounts (created automatically at install) <strong>cannot use cross-device cloud sync and are for single-device use only</strong>: an anonymous identity has no password and cannot be signed into on another device. Your local web-page annotations are never automatically synced to our servers, so they are not subject to server-side cleanup. However, if you used an anonymous account to create shares or sync self-created documents via "Page mark", server-side data (primarily shares and synced self-created documents) may be purged based on server disk capacity if the anonymous account remains unused for <strong>more than 20 consecutive days</strong>. We recommend registering a free regular account to unlock cross-device cloud sync — everything you made moves into your account automatically.</p>
         <ul class="docs-list">
           <li><strong>Automatic</strong> — local changes are pushed automatically (batched, usually within half a minute); updates from your other devices are pulled every few minutes, and also at login or when the manager opens.</li>
           <li><strong>Manual</strong> — press <strong>Sync now</strong> in the manager header for an immediate round trip with a summary of what was uploaded, downloaded, and updated.</li>
@@ -88,6 +89,12 @@
       <section class="docs-section">
         <h2 class="docs-h2" id="conflicts">Conflicts</h2>
         <p>If the same annotation was changed on two devices before a sync, the <strong>latest change wins</strong>. A conflict never loses data silently — the losing change is listed in the sync summary so you can see what happened.</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="multi-device">Signing in on a second device</h2>
+        <p>Sync is designed for <strong>one device at a time</strong>. When you sign in on a device while your account has an active session on another device, a notice lists the other device (for example, "chrome · 12-14") and asks whether to sign in anyway. Nothing is forced: confirming keeps both devices signed in — <strong>the other device is not signed out</strong> — but if both stay in use simultaneously, their changes can overwrite each other. To switch devices safely, sign out on the old one first, or just stop using it for annotation.</p>
+        <p>You can check which device a session belongs to by its name in the notice. Signing in again in the same browser never triggers the notice.</p>
       </section>
 
       <section class="docs-section">

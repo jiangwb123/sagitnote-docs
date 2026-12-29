@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>发布本地网站 — Sagitnote 帮助文档</title>
+  <meta name="description" content="把本机的文件夹——一个小网站或 Markdown/Obsidian 笔记库——接入 Sagitnote 批注：你和协作者在页面上标注、批注、回复讨论，再一条链接分享整站。">
+  <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/site-publishing.html">
+  <link rel="alternate" hreflang="en" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/site-publishing.html">
+  <link rel="alternate" hreflang="zh" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/site-publishing.html">
+  <link rel="alternate" hreflang="x-default" href="https://jiangwb123.github.io/sagitnote-docs/docs/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="docs-body" data-doc-id="site-publishing" data-doc-lang="zh">
+
+  <header class="docs-topbar">
+    <div class="docs-topbar-inner">
+      <a class="docs-brand" href="../../index.html">
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="#12875F"/>
+          <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 24.8 Q38.6 25.4 39.2 58" stroke-width="4.8"/>
+            <path d="M15.8 48.2 L34.3 29.7" stroke-width="4"/>
+            <rect x="44.43" y="6" width="13.57" height="13.57" rx="1.2" stroke-width="4.4"/>
+          </g>
+          <polygon points="42.3,21.7 38.2,33.6 30.4,25.8" fill="#FFFFFF"/>
+        </svg>
+        <span>Sagitnote</span>
+        <span class="docs-brand-badge">文档</span>
+      </a>
+      <nav class="docs-topbar-nav">
+        <a class="docs-topbar-link docs-topbar-link--home" href="../../index.html">首页</a>
+        <a class="docs-lang-switch" id="docsLangSwitch" href="../en/">English</a>
+        <button class="docs-menu-btn" id="docsMenuBtn" aria-label="打开导航">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar" id="docsSidebar">
+      <nav id="docsSidebarNav" aria-label="文档导航"></nav>
+    </aside>
+    <div class="docs-shade" id="docsShade"></div>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb">
+        <a href="index.html">文档</a><span class="docs-crumb-sep">›</span><span>同步与分享</span><span class="docs-crumb-sep">›</span><span class="docs-crumb-current">发布本地网站</span>
+      </nav>
+
+      <header class="docs-page-head">
+        <h1 class="docs-page-title">发布本地网站</h1>
+        <p class="docs-page-lede">把本机的文件夹——一个小网站或 Markdown/Obsidian 笔记库——接入 Sagitnote，让你和协作者能在这些页面上<strong>标注、批注、回复讨论</strong>，并把整站一条链接分享出去。</p>
+      </header>
+
+      <div class="docs-noscript-nav">
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+      </div>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="about">发布站点能做什么</h2>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p><strong>这是批注与协作功能，不是网站托管服务。</strong>发布站点的目的是让你本地的 HTML / Markdown 文件也能像普通网页一样被标注、批注，并分享给他人一起讨论——而不是用来对外提供网站访问。分享链接需要手动创建，创建前外部无人能访问；能力与配额围绕标注和协作设计（见下方<a href="#limits">限额</a>）。</p>
+          </div>
+        </div>
+        <p>Sagitnote 可以把你本机的一个文件夹接入为<strong>本地站点</strong>——挂在你账号名下的一组可标注页面。发布后你会得到两样东西：</p>
+        <ul class="docs-list">
+          <li><strong>属主地址</strong>：只有你能打开（从标注管理器进入）。它和普通网页一样，全部标注工具都可用，标记会保存到你的标注库。</li>
+          <li><strong>分享链接</strong>：需要时手动创建，发给别人。访客可以逐页浏览整站、看到你的标注，也能按你设置的权限自己标注、回复——所有改动实时同步（见<a href="sharing-links.html">分享链接</a>）。</li>
+        </ul>
+        <p>发布时有两个互相独立的选择：</p>
+        <ul class="docs-list">
+          <li><strong>内容类型</strong>——<em>HTML 文件夹</em>（原样发布文件夹里的网页）或 <em>Markdown 文件夹</em>（把 <code class="docs-inline-code">.md</code> 笔记发布成网页，支持 Obsidian 语法）。</li>
+          <li><strong>发布方式</strong>——<em>隧道</em>（文件留在本机，访客访问时实时读取）或 <em>托管</em>（整个文件夹上传云端，由云端提供访问）。</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="requirements">使用条件</h2>
+        <ul class="docs-list">
+          <li><strong>已登录</strong>——站点发布需要<strong>注册账号</strong>（匿名账号不可用），且你的套餐需包含此功能（见<a href="plans-and-limits.html">版本与限额</a>）。免费版可同时激活 1 个隧道站点；Pro 可同时激活隧道 3 个 + 托管 3 个。</li>
+          <li><strong>隧道模式</strong>额外要求 Chrome 116 及以上版本（Edge 等 Chromium 浏览器同样适用）。</li>
+          <li><strong>托管模式</strong>需要套餐开通托管发布与托管存储；上传的文件占用云端存储额度。</li>
+        </ul>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p>不确定套餐是否包含？打开标注管理器的<strong>功能</strong>菜单——「本地网页路由」入口会按你的套餐显示（或说明缺什么）。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="publish">发布一个站点</h2>
+        <ol class="doc-steps">
+          <li>
+            <div class="doc-step-title">打开站点管理</div>
+            <div class="doc-step-body"><p>在标注管理器打开<strong>功能</strong>菜单 → <strong>本地网页路由</strong>，点<strong>发布新站点</strong>。</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">选择内容类型与发布方式</div>
+            <div class="doc-step-body"><p>先选 <strong>HTML 文件夹</strong>或 <strong>Markdown 文件夹</strong>，再选<strong>隧道</strong>或<strong>托管</strong>。若套餐不含托管模式，该选项会置灰并提示。</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">选择文件夹</div>
+            <div class="doc-step-body"><p>选中本机文件夹。<em>HTML 文件夹</em>要求根目录至少有一个 <code class="docs-inline-code">.html</code>/<code class="docs-inline-code">.htm</code> 文件；<em>Markdown 文件夹</em>会被递归扫描并显示笔记预览（超过 2,000 个文件的文件夹无法发布）。如果这个文件夹发布过，Sagitnote 会提示直接使用已有站点，无需重复发布。</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">填写信息并发布</div>
+            <div class="doc-step-body"><p>设置<strong>标题</strong>、选择<strong>首页文件</strong>，可选填<strong>本地路径备注</strong>（浏览器读不到真实路径，仅作提示）。点<strong>发布</strong>。托管模式会显示置顶进度：扫描 → 上传 → 清理云端多余文件。</p></div>
+          </li>
+          <li>
+            <div class="doc-step-title">启用站点</div>
+            <div class="doc-step-body"><p>新站点默认处于<strong>暂停</strong>状态。点<strong>立即启用</strong>上线——同时启用的数量受套餐限制（暂停的站点不占名额）。也可以稍后在站点列表中启用。</p></div>
+          </li>
+        </ol>
+        <div class="docs-callout docs-callout--note">
+          <span class="docs-callout-icon">ℹ</span>
+          <div class="docs-callout-body">
+            <p>创建站点不限量——只有<strong>启用</strong>才计入套餐的「同时激活数」。可以先备好多个站点，按需切换。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="tunnel">隧道模式——文件留在本机</h2>
+        <p>隧道模式不上传任何文件。插件与 Sagitnote 服务端保持一条实时连接，访客的每个请求都从你的文件夹现场读取——访客看到的永远与磁盘上的文件一致。改了文件立即生效，无需重新上传。</p>
+        <ul class="docs-list">
+          <li><strong>浏览器必须保持开启</strong>（且已登录）。隧道断开期间，访客会看到离线页。意外掉线约 1 分钟内自动重连。</li>
+          <li><strong>每个账号只有一条隧道连接。</strong>如果在另一台浏览器登录，隧道会被顶替，原浏览器几分钟内保持离线（显示「已在其他设备在线」）。</li>
+          <li>单个文件最大 <strong>10 MB</strong>；支持常见网页类型（HTML、CSS、JS、图片、字体、音视频、PDF、Markdown 等）。以 <code class="docs-inline-code">/</code> 开头的资源路径会自动改写——但 JS 运行时拼出来的地址不会。</li>
+          <li>前端路由提示：单页应用的「漂亮路由」（如 <code class="docs-inline-code">/app/about</code>，没有对应文件）刷新会 404。哈希路由（<code class="docs-inline-code">…/index.html#/about</code>）可用，且每个路由有自己独立的标注。</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="hosted">托管模式——上传到云端</h2>
+        <p>托管模式把整个文件夹上传到云端对象存储，由云端直接提供访问。访客任何时候打开都有效——<strong>你的浏览器无需一直运行</strong>。</p>
+        <ul class="docs-list">
+          <li>上传的文件计入套餐的<strong>托管存储</strong>额度，它是云端存储总额度的一部分。</li>
+          <li>文件有改动后点<strong>重新上传</strong>：增量进行——未变化的文件（路径与内容一致）自动跳过，本机已删除的文件会从云端副本中清理。</li>
+          <li>每站最多 <strong>2,000 个文件</strong>；超过 10 MB 的文件会跳过（云端保留旧版本并提示）。</li>
+          <li>如果文件夹无法完整扫描（子目录读不了、层级过深），本次上传会中止且不动云端副本——不会出现传一半的状态。</li>
+        </ul>
+        <div class="docs-callout docs-callout--tip">
+          <span class="docs-callout-icon">💡</span>
+          <div class="docs-callout-body">
+            <p>对方什么时候打开链接不可控时（比如发客户审阅），选托管模式。本地快速预览、或文件不方便离开本机时，选隧道模式。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="markdown">Markdown 文件夹（支持 Obsidian）</h2>
+        <p>发布 Markdown 文件夹会把笔记变成网页。每个 <code class="docs-inline-code">.md</code> 文件都有一个 <code class="docs-inline-code">.html</code> 地址（<code class="docs-inline-code">/notes/Foo.md</code> → <code class="docs-inline-code">/notes/Foo.html</code>）；同名真实 <code class="docs-inline-code">.html</code> 优先。只有 Markdown 类型的站点会转换 <code class="docs-inline-code">.md</code>——HTML 类型原样提供文件。</p>
+        <ul class="docs-list">
+          <li><strong>双向链接</strong>——<code class="docs-inline-code">[[笔记]]</code>、<code class="docs-inline-code">[[笔记#标题]]</code>、<code class="docs-inline-code">[[笔记#^块]]</code> 都会变成真实链接；解析不到的显示为纯文本样式。</li>
+          <li><strong>嵌入</strong>——<code class="docs-inline-code">![[图片.png|600]]</code>、<code class="docs-inline-code">![[笔记]]</code>、<code class="docs-inline-code">![[笔记#标题]]</code>（嵌入不超过 3 层），音视频与 PDF 嵌入同样支持。</li>
+          <li><strong>Callout</strong>（含可折叠）、<code class="docs-inline-code">==高亮==</code>、<code class="docs-inline-code">#标签</code>、<code class="docs-inline-code">%%注释%%</code>（隐藏）与 <strong>KaTeX 公式</strong>都会渲染。Mermaid 图目前按代码块显示。</li>
+          <li><strong>YAML frontmatter</strong> 会被剥离；页面标题优先取 frontmatter，其次第一个 H1，最后文件名。</li>
+          <li><strong>目录页</strong>——没有首页文件的文件夹会自动生成索引页：列出该目录的笔记与子文件夹（带页面数徽标）和面包屑。目录页是访问时现生成的——不在你的文件夹里，也绝不写回文件夹。向导和站点卡片会把这类首页标注为「（自动生成）」。</li>
+        </ul>
+        <p>首页候选顺序：真实 <code class="docs-inline-code">index.html</code> → <code class="docs-inline-code">index.md</code> → <code class="docs-inline-code">README.md</code> → 自动生成索引页。</p>
+        <p><strong>Obsidian Canvas：</strong><code class="docs-inline-code">.canvas</code> 画布文件会发布为同名 <code class="docs-inline-code">.html</code> 页面（<code class="docs-inline-code">/看板.canvas</code> → <code class="docs-inline-code">/看板.html</code>）。发布后的页面是一个可滚动画布，涵盖全部节点类型——文本（按 Markdown 渲染）、嵌入笔记、图片与嵌套画布、外链、带 Obsidian 预设配色的分组——外加带箭头与标签的 SVG 连线。同名真实 <code class="docs-inline-code">.html</code> 或 <code class="docs-inline-code">.md</code> 优先；<code class="docs-inline-code">.canvas</code> 原文件本身绝不发布、绝不上传。</p>
+        <p><strong>源位置锚：</strong>发布后的 Markdown 页面上，每个块与列表项都知道自己来自哪里——源文件与该文件内的绝对行号（含 frontmatter）。用面板「更多」菜单的<em>生成页面修改提示词</em>时，每条标注都会带「源文件位置」，提示词会引导 AI 直接修改你的源文件而不是网页——在 Obsidian 里改笔记、重新发布即可。通过 <a href="ai-agent-bridge.html">AI 智能体桥</a>，AI 工具同样能拿到这些源位置。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="manage">管理站点</h2>
+        <p>标注管理器的<strong>本地网页路由</strong>弹窗中，每个站点是一张卡片：状态、发布方式（托管/隧道）与内容类型（HTML/Markdown）徽章、文件夹名、首页文件、创建时间、你的路径备注，托管站点还显示已上传的文件数与总大小。顶部汇总行显示「活跃 N / M」等配额情况。</p>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead><tr><th>状态</th><th>含义</th></tr></thead>
+            <tbody>
+              <tr><td>在线</td><td>隧道已连接——访客可以浏览站点。</td></tr>
+              <tr><td>连接中 / 重连中</td><td>隧道正在建立或重新连接。</td></tr>
+              <tr><td>离线</td><td>隧道断开，访客看到离线页。</td></tr>
+              <tr><td>已在其他设备在线</td><td>另一台登录的浏览器当前持有隧道。</td></tr>
+              <tr><td>需重新授权</td><td>文件夹访问权限被重置（如重载插件后）。点<strong>重新授权</strong>（隧道）或<strong>重新上传</strong>（托管）重新授权。</td></tr>
+              <tr><td>文件夹缺失</td><td>文件夹被移动、重命名或删除。用<strong>重新选择文件夹</strong>重新绑定。</td></tr>
+              <tr><td>本机未绑定文件夹</td><td>该站点不是从本机发布的（换设备或重装插件后）。用<strong>重新选择文件夹</strong>绑定本机文件夹。</td></tr>
+              <tr><td>已暂停</td><td>站点处于关闭状态（见下）。</td></tr>
+              <tr><td>已过期</td><td>套餐的站点期已结束（如订阅到期）。</td></tr>
+              <tr><td>需要 Chrome 116+</td><td>当前浏览器无法保持隧道在线。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>卡片操作：<strong>打开页面</strong> · <strong>分享站点</strong> · <strong>暂停</strong>/<strong>启用</strong> · <strong>编辑</strong>（标题、首页文件、路径备注） · <strong>重新授权</strong> / <strong>重新上传</strong> · <strong>重新选择文件夹</strong> · <strong>删除</strong>。</p>
+        <ul class="docs-list">
+          <li><strong>暂停 = 整站关闭。</strong>暂停期间连你自己的属主地址也会显示「站点已暂停」，并且不能新建分享。管理操作（编辑、重新上传、删除）不受影响。</li>
+          <li><strong>删除</strong>后站点链接立即失效。访客的批注与回复会保留；托管站点的云端存储随之释放。</li>
+          <li><strong>每个账号同时只有一条实时连接。</strong>实时连接被另一台登录的浏览器接管后，本机保持离线（普通标注同步不受影响——暂停的只是实时通道），状态显示「已在其他设备在线」。要把实时连接移回本机，打开<strong>本地文件发布为站点</strong>弹窗，点隧道状态旁的<strong>在本机恢复接管</strong>——另一台设备随即离线。</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="share">把站点分享给访客</h2>
+        <p>点站点卡片上的<strong>分享站点</strong>（或向导完成页上的同名按钮）。弹窗与文档分享相同：勾选权限——<strong>查看 / 创建标注 / 回复 / 编辑他人标注</strong>——可选口令，并选择有效期。弹窗下方列出本站全部分享链接（复制 / 打开 / 编辑 / 重生成换码 / 启用 / 停用）。</p>
+        <ul class="docs-list">
+          <li>访客打开 <code class="docs-inline-code">/share/{code}</code> 链接（可直达站内某一页），即可从那里浏览整站。标注按页独立——首页上的标记不会出现在其它页面，反之亦然。</li>
+          <li>访客身份是<strong>站点级</strong>的：在本站任一链接下设置的昵称，整站每页、每条分享链接都通用。</li>
+          <li>站点分享计入套餐的<strong>活跃分享数</strong>限额，出现在功能菜单的<strong>分享管理</strong>里。创建分享不要求隧道在线——但隧道站点显然要在线时访客才读得到页面。</li>
+          <li>标注、回复、删除——无论是访客还是你——都会近乎实时地出现在所有已打开的页面上（见<a href="sharing-links.html">分享链接</a>）。</li>
+        </ul>
+        <p>属主地址只属于你：<strong>打开页面</strong>会写入一个短时浏览器 cookie（1 小时；保持站点页打开会每 45 分钟自动续期）并在新标签页打开站点。把地址粘贴到没有该会话的浏览器只会看到「仅发布者可打开」页。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="limits">限额</h2>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead><tr><th>项目</th><th>限额</th></tr></thead>
+            <tbody>
+              <tr><td>开通条件</td><td>注册账号（匿名账号不可用）且套餐包含本地网页路由。免费版仅隧道模式；Pro 含隧道与托管两种模式。</td></tr>
+              <tr><td>同时激活的隧道站点数</td><td>免费版：1；Pro：3</td></tr>
+              <tr><td>同时激活的托管站点数</td><td>免费版：不可用；Pro：3</td></tr>
+              <tr><td>托管存储</td><td>免费版：不可用；Pro：512 MB——计入云端存储总额度</td></tr>
+              <tr><td>单站文件数</td><td>2,000（发布 Markdown 文件夹与托管上传时校验）</td></tr>
+              <tr><td>单文件大小</td><td>10 MB（隧道：不提供访问；托管：上传时跳过）</td></tr>
+              <tr><td>创建站点数</td><td>不限——只有启用才计入「同时激活数」</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+
+      <nav class="docs-pager">
+        <div class="docs-pager-prev"><a href="sharing-links.html"><span class="docs-pager-label">上一篇</span><span class="docs-pager-title">← 分享链接</span></a></div>
+        <div class="docs-pager-next"><a href="plans-and-limits.html"><span class="docs-pager-label">下一篇</span><span class="docs-pager-title">版本与限额 →</span></a></div>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" id="docsToc">
+      <div class="docs-toc-title">本页目录</div>
+      <div id="docsTocList"></div>
+    </aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>© 2026 Sagitnote</span>
+      <div class="docs-footer-links">
+        <a href="../../index.html">首页</a>
+        <a href="../../privacy-policy-zh.html">隐私政策</a>
+        <a href="../../terms-of-service-zh.html">服务条款</a>
+        <a href="mailto:service@webnoteshub.com">service@webnoteshub.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/docs-nav.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

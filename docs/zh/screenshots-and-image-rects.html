@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>截图与图片矩形 — Sagitnote 帮助文档</title>
-  <meta name="description" content="把页面区域截成图片批注、给图片画矩形框，以及直接批注图片。">
+  <title>页面截图 — Sagitnote 帮助文档</title>
+  <meta name="description" content="把页面任意区域截成截图标注——长区域自动滚动拼接，截图随标注保存。">
   <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/screenshots-and-image-rects.html">
   <link rel="alternate" hreflang="en" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/screenshots-and-image-rects.html">
   <link rel="alternate" hreflang="zh" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/screenshots-and-image-rects.html">
@@ -48,22 +48,22 @@
 
     <main class="docs-main">
       <nav class="docs-breadcrumb">
-        <a href="index.html">帮助文档</a><span class="docs-crumb-sep">›</span><span>标注进阶</span><span class="docs-crumb-sep">›</span><span class="docs-crumb-current">截图与图片矩形</span>
+        <a href="index.html">帮助文档</a><span class="docs-crumb-sep">›</span><span>标注进阶</span><span class="docs-crumb-sep">›</span><span class="docs-crumb-current">页面截图</span>
       </nav>
 
       <header class="docs-page-head">
-        <h1 class="docs-page-title">截图与图片矩形</h1>
-        <p class="docs-page-lede">把页面区域截成图片批注、给图片画矩形框，以及直接批注图片。</p>
+        <h1 class="docs-page-title">页面截图</h1>
+        <p class="docs-page-lede">把页面任意区域截成截图标注——长区域自动滚动拼接，截图随标注保存。</p>
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">截图与图片矩形</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
       </div>
 
       
       <section class="docs-section">
         <h2 class="docs-h2" id="page-screenshot">页面截图 — 框选即截</h2>
-        <p>在面板上选择<strong>页面截图</strong>，在页面任意位置拖出矩形，Sagitnote 会把该区域截成图片批注：</p>
+        <p>在面板上选择<strong>页面截图</strong>，在页面任意位置拖出矩形，Sagitnote 会把该区域截成截图标注：</p>
         <ul class="docs-list">
           <li><strong>区域超过一屏？</strong>没问题——页面会自动滚动拼接，长区块一次框完。</li>
           <li>扩展界面不会被截进图里；截取瞬间你的虚线选框也会自动隐藏。</li>
@@ -73,25 +73,16 @@
       </section>
 
       <section class="docs-section">
-        <h2 class="docs-h2" id="image-rect">图片矩形 — 给图片画框</h2>
-        <p><strong>图片矩形</strong>在图片上画实线矩形框。它只对图片生效：鼠标悬停到图片上（光标变为十字）后在图片内拖拽。如果点在了非图片区域，会有提示提醒你在图片上拖拽。</p>
-        <ul class="docs-list">
-          <li>开启设置里的<strong>自动保存图片</strong>（默认开启）后，Sagitnote 会把你标注过的图片存一份到本地——即使图片日后被改动或下线，标注依然稳定。</li>
-          <li>边框粗细跟随面板线宽，颜色跟随调色板。</li>
-        </ul>
-      </section>
-
-      <section class="docs-section">
-        <h2 class="docs-h2" id="image-annotation">图片批注 — 直接批注一张图</h2>
-        <p>除了画矩形，Sagitnote 还支持<strong>图片批注</strong>：用图片矩形工具悬停到图片上，点图片角落出现的<strong>笔形图标</strong>。整张图片会被登记为一条独立批注——并自动生成缩略图——你可以给整张图写批注，比如"这张图表数据有误"，而不只是图中某个区域。</p>
-        <p>可批注图片的最小尺寸（默认 100 × 100 像素）可在<strong>设置 → 图片标注</strong>中调整。</p>
+        <h2 class="docs-h2" id="screenshot-to-doc">截图转文档，一键分享</h2>
+        <p>页面截图的悬停工具条上有一个专门的<strong>「截图分享与协作」</strong>按钮。点一下，截图就会复制成你库中的一篇新文档，并在新标签页打开——之后可以继续批注，也能像其他文档一样生成分享链接发给别人。文档保存在你的账号里，与原网页不再关联。</p>
+        <p>该功能需要已登录账号（截图经账号云同步保存），并占用每日新建文档额度。</p>
       </section>
 
       <section class="docs-section">
         <h2 class="docs-h2" id="storage">截图存在哪里</h2>
         <ul class="docs-list">
           <li><strong>本地</strong>——截图保存在浏览器中，与标注一起使用。</li>
-          <li><strong>套餐包含图片上云</strong>时，截图和被标注的图片会上传到你账号的存储空间，其他设备也能看到；否则图片数据只保留在创建它的设备上（其他设备回退显示原图地址）。</li>
+          <li><strong>登录后</strong>，截图会上传到你账号的存储空间，其他设备也能看到；不上传时，图片数据只保留在创建它的设备上。</li>
         </ul>
       </section>
 

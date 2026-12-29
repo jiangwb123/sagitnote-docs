@@ -57,13 +57,14 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">截图与图片矩形</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
       </div>
 
       
       <section class="docs-section">
         <h2 class="docs-h2" id="how">同步如何工作</h2>
         <p>所有注册账号均默认开通云同步。你标注的一切——页面、文件夹、标注、标签、文档和快照——都会备份到你的账号。在另一台设备登录同一账号即可把库带过来；新改动双向自动流动。</p>
+        <p>匿名账号（安装时自动创建）<strong>无法使用跨设备云同步功能，仅限单机使用</strong>：匿名身份没有密码、无法在其它设备上登录，你在普通网页上的本地标记不会自动同步到服务端，因而也不存在被服务端清除的情况。但若通过匿名账号创建了分享或使用「页面标记」将自建文档同步到服务端，当该匿名账号连续<strong>超过 20 天未使用</strong>时，服务端可能根据系统磁盘情况清除保存在服务端的分享与自建文档数据。建议尽量注册免费正式账号，既可解锁跨设备云同步，原有数据也会自动归入你的账号。</p>
         <ul class="docs-list">
           <li><strong>自动</strong>——本地改动聚合后自动推送（通常半分钟内）；其他设备的更新每隔几分钟拉取一次，登录和打开管理器时也会同步。</li>
           <li><strong>手动</strong>——点管理器顶栏的<strong>立即同步</strong>，立即往返一次，并给出上传/下载/更新的摘要。</li>
@@ -88,6 +89,12 @@
       <section class="docs-section">
         <h2 class="docs-h2" id="conflicts">冲突</h2>
         <p>同一条标注在两台设备上先后被修改时，<strong>以最新的修改为准</strong>。冲突不会无声地丢掉任何一边——它会在同步摘要中列出，让你知道发生了什么。</p>
+      </section>
+
+      <section class="docs-section">
+        <h2 class="docs-h2" id="multi-device">在第二台设备上登录</h2>
+        <p>同步按<strong>单设备使用设计</strong>。当你的账号已在某台设备上登录、又在另一台设备上登录时，会看到一条提示，列出对方设备（例如「chrome · 12-14」）并询问是否仍要登录。没有任何强制：确认后两台设备都保持登录——<strong>对方不会被登出</strong>——但如果两台设备同时使用，改动可能相互覆盖。要安全地换设备，先在旧设备上登出，或者干脆不再用它做标注。</p>
+        <p>提示里会显示设备名，方便你判断是哪台设备。在同一浏览器里重新登录不会触发该提示。</p>
       </section>
 
       <section class="docs-section">

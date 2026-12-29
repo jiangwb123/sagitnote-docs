@@ -57,13 +57,13 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">截图与图片矩形</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
+        <strong>文档页面:</strong> <a href="index.html">欢迎与快速上手</a> · <a href="annotation-tools.html">网页标注工具</a> · <a href="manager-page.html">标注管理器</a> · <a href="text-highlights.html">文本高亮</a> · <a href="screenshots-and-image-rects.html">页面截图</a> · <a href="element-marks-and-frames.html">元素标记与内嵌区域</a> · <a href="keyboard-shortcuts.html">快捷键</a> · <a href="ai-agent-bridge.html">AI 智能体桥（MCP）</a> · <a href="folders-and-favorites.html">文件夹与收藏</a> · <a href="backup-import-export.html">备份、导入与导出</a> · <a href="cloud-sync.html">云同步</a> · <a href="sharing-links.html">分享链接</a> · <a href="site-publishing.html">发布本地网站</a> · <a href="plans-and-limits.html">版本与限额</a> · <a href="own-documents.html">自建文档</a> · <a href="annotating-pdfs.html">PDF 批注</a> · <a href="snapshots.html">页面快照</a> · <a href="troubleshooting.html">问题排查</a> · <a href="faq.html">常见问题</a> · <a href="contact-support.html">联系支持</a>
       </div>
 
       
       <section class="docs-section">
         <h2 class="docs-h2" id="what">哪些内容能分享</h2>
-        <p>分享用于<strong>自建文档</strong>和<strong>文档快照</strong>——那些值得转给别人的标注内容。普通网页保持私密：它们的标注只存在于你的库里。</p>
+        <p>分享用于<strong>自建文档</strong>、<strong>文档快照</strong>和<strong>发布的本地站点</strong>（见<a href="site-publishing.html">发布本地网站</a>）——那些值得转给别人的标注内容。普通网页保持私密：它们的标注只存在于你的库里。</p>
         <div class="docs-callout docs-callout--note">
           <span class="docs-callout-icon">ℹ</span>
           <div class="docs-callout-body">
@@ -81,7 +81,7 @@
           </li>
           <li>
             <div class="doc-step-title">设置权限</div>
-            <div class="doc-step-body"><p>选择接收方能做什么：<strong>查看</strong>、<strong>标注</strong>、<strong>回复</strong>、<strong>编辑</strong>。默认勾选查看，可自由组合。</p></div>
+            <div class="doc-step-body"><p>选择接收方能做什么：<strong>查看</strong>、<strong>标注</strong>（创建自己的标记）、<strong>回复</strong>别人的标注、<strong>编辑</strong>他人的标注（修改或删除别人留下的标记）。默认勾选查看，可自由组合。</p></div>
           </li>
           <li>
             <div class="doc-step-title">加密（可选）</div>
@@ -89,7 +89,7 @@
           </li>
           <li>
             <div class="doc-step-title">设置有效期</div>
-            <div class="doc-step-body"><p>选择链接有效时长：1、3、7、15 或 30 天（默认 7 天）。到期后链接自动失效。</p></div>
+            <div class="doc-step-body"><p>选择链接有效时长：默认提供 1、3、7、15、30 天，默认选中 7 天，具体选项以你的套餐为准。链接到期自动失效；新建的分享不再支持永久有效。</p></div>
           </li>
           <li>
             <div class="doc-step-title">发送</div>
@@ -111,15 +111,21 @@
       </section>
 
       <section class="docs-section">
-        <h2 class="docs-h2" id="replies">协作者的回复</h2>
-        <p>当别人在被分享的文档上标注或回复时，下次<strong>你</strong>打开这个页面，他们的内容会直接出现在页面上——并带作者名。你可以在页面上直接回复，把整个讨论留在文档上。如果某个页面里有其他账号的标注想留作己用，抽屉里的<strong>「全部转为我的」</strong>可以把该页所有标注一次性转给你（单向操作，逐页进行）。</p>
+        <h2 class="docs-h2" id="replies">实时更新与回复</h2>
+        <p>分享页是<strong>实时</strong>的。任何人标注、回复或删除标记——无论你还是访客——几秒内就会出现在所有已打开这个页面的人的屏幕上。不需要重新打开页面；即使连接断开，重连后也会把断线期间的改动补齐。当你正在拖动标记或输入批注时，更新会等你完成后再进行，不会打断操作。</p>
+        <p>回复是双向的：访客可以在页面上直接回复你的标注，你也可以回复他们的——都带作者名，整个讨论就留在文档上。匿名账号的标注显示为「匿名用户」。</p>
+        <ul class="docs-list">
+          <li>访客创建的标注<strong>不占用</strong>你的个人标注限额——每个分享有独立的协作上限（每个分享 1,000 条标注）。</li>
+          <li>访客随标注上传的图片仍计入你的云端存储。</li>
+        </ul>
+        <p>如果某个页面里有其他账号的标注想留作己用，抽屉里的<strong>「全部转为我的」</strong>可以把该页所有标注一次性转给你（单向操作，逐页进行）。</p>
       </section>
 
       <section class="docs-section">
         <h2 class="docs-h2" id="tools">分享页上的标注工具</h2>
         <p>勾选了<strong>标注</strong>或<strong>编辑</strong>权限的分享，打开后会出现完整的标记控制面板。在电脑上，它是悬浮于页面右侧的竖排工具栏，可拖动、可最小化，提供：</p>
         <ul class="docs-list">
-          <li><strong>绘图与标记</strong> — 箭头、旗帜、矩形框、图片矩形、自由线条、添加文字、元素标记。</li>
+          <li><strong>绘图与标记</strong> — 箭头、旗帜、矩形框、椭圆、自由线条、添加文字、元素标记。</li>
           <li><strong>文本高亮</strong> — 划选文字后在浮条上点颜色即可；勾选<strong>自动</strong>后划选即高亮。</li>
           <li><strong>面板控件</strong> — 线宽、颜色、样式，💬 批注弹窗开关，浏览（标注列表抽屉），撤销与帮助。</li>
         </ul>
@@ -131,17 +137,26 @@
         <p>在手机浏览器打开分享链接即可标注，无需安装扩展。工具栏停靠在屏幕底部，按钮自动换行、全部可见；捏合缩放时工具栏仍跟随可视区域。交互按触屏设计：单指在页面上绘制，双指平移缩放浏览。</p>
         <p>为适配触屏，手机分享页的工具与电脑端略有取舍：</p>
         <ul class="docs-list">
-          <li><strong>可用工具</strong> — 箭头、图片矩形、自由线条、添加文字，以及文本高亮（长按划选文字，在浮条上点颜色高亮或点批注按钮）。</li>
+          <li><strong>可用工具</strong> — 箭头、椭圆、自由线条、添加文字，以及文本高亮（长按划选文字，在浮条上点颜色高亮或点批注按钮）。</li>
           <li><strong>暂不提供的创建工具</strong> — 旗帜、矩形框、元素标记与页面截图。这类标注此前创建的仍会正常显示，只是不能在手机上新增。</li>
           <li><strong>框选文字（手机专属）</strong> — 在段落上拖一个矩形框，框内文字一次性全部选中，随后弹出样式选择器——点一个颜色，整个框就作为一条高亮标注生成。电脑端用鼠标划选文字已足够，因此不提供该工具。</li>
         </ul>
         <p>其余体验与电脑端一致：标注列表从底部弹出（覆盖在页面上），带批注的标记收起后会留下气泡图标，点按即可重新打开批注，弹窗超出屏幕时也会自动收回屏内。只读分享同样不显示工具栏。</p>
       </section>
 
+      <section class="docs-section">
+        <h2 class="docs-h2" id="notice-and-compliance">提醒条幅与内容合规</h2>
+        <ul class="docs-list">
+          <li><strong>分享页提醒条幅</strong>：除持有有效 Pro 套餐的用户外，匿名账号及免费版账号创建的分享页面顶部会自动显示来源与风险提醒条幅（表明内容由用户发布并附带举报入口）。不得通过样式或脚本等手段隐藏、遮挡或篡改该提醒条幅。Pro 用户的分享页默认不展示该条幅，但同样受全部内容合规与举报规则约束。</li>
+          <li><strong>发布者自负全责</strong>：你对你分享的全部内容及自建文档承担全部法律责任，严禁上传、发布或传播任何违法违规、网络钓鱼、欺诈、恶意软件或侵权内容。</li>
+          <li><strong>违规处置</strong>：凡存在违规发布的分享内容，管理员有权在不事先通知的情况下<strong>直接删除违规内容或禁用相关账号</strong>。详见<a href="../../terms-of-service-zh.html">服务条款</a>第 3 条。</li>
+        </ul>
+      </section>
+
 
       <nav class="docs-pager">
         <div class="docs-pager-prev"><a href="cloud-sync.html"><span class="docs-pager-label">上一篇</span><span class="docs-pager-title">← 云同步</span></a></div>
-        <div class="docs-pager-next"><a href="plans-and-limits.html"><span class="docs-pager-label">下一篇</span><span class="docs-pager-title">版本与限额 →</span></a></div>
+        <div class="docs-pager-next"><a href="site-publishing.html"><span class="docs-pager-label">下一篇</span><span class="docs-pager-title">发布本地网站 →</span></a></div>
       </nav>
     </main>
 

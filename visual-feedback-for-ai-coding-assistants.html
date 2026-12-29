@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How to Give AI Coding Assistants Visual Feedback | Sagitnote</title>
-  <meta name="description" content="How to give AI coding assistants visual feedback: pair each mark with a machine-readable anchor. Free workflow with Sagitnote's Modification Prompts.">
+  <meta name="description" content="How to give AI coding assistants visual feedback: pair each mark with a machine-readable anchor, or let agents read marks directly via MCP. Free.">
   <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/visual-feedback-for-ai-coding-assistants.html">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sagitnote">
   <meta property="og:title" content="How to Give AI Coding Assistants Visual Feedback | Sagitnote">
-  <meta property="og:description" content="Pair each mark with a machine-readable anchor. Free workflow with Sagitnote's Modification Prompts.">
+  <meta property="og:description" content="Pair each mark with a machine-readable anchor — or let AI agents read your marks directly via MCP. Free with Sagitnote.">
   <meta property="og:url" content="https://jiangwb123.github.io/sagitnote-docs/visual-feedback-for-ai-coding-assistants.html">
   <meta property="og:image" content="https://jiangwb123.github.io/sagitnote-docs/image/checkout-banner-1200x630-en-light.png">
   <meta property="og:locale" content="en_US">
@@ -49,8 +49,9 @@
           { "@type": "HowToStep", "name": "Mark the issues on the live page", "text": "Open the page in Chrome or Edge, enable Sagitnote, and mark each problem with an arrow, box, highlight, or note — writing the fix you want in the note." },
           { "@type": "HowToStep", "name": "Generate the Modification Prompt", "text": "From the annotation panel's More menu, choose Generate Modification Prompts. Sagitnote aggregates every mark into one structured Markdown document." },
           { "@type": "HowToStep", "name": "Copy or download", "text": "Copy the prompt to the clipboard or download it as a .md file." },
-          { "@type": "HowToStep", "name": "Paste into your assistant", "text": "Paste it into Claude Code, Cursor, Copilot, Windsurf, Cline, or any chat-based assistant — or feed the XPath anchors to an agent with browser access via Chrome DevTools MCP." },
-          { "@type": "HowToStep", "name": "Review and iterate", "text": "After the fix lands, re-check the page and mark whatever is still off — each round produces a fresh, anchored prompt." }
+          { "@type": "HowToStep", "name": "Paste into your assistant", "text": "Paste it into Claude Code, Cursor, Copilot, Windsurf, Cline, or any chat-based assistant — or skip pasting: enable Sagitnote's Agent Bridge (MCP) and let the agent read the marks directly." },
+          { "@type": "HowToStep", "name": "Review and iterate", "text": "After the fix lands, re-check the page and mark whatever is still off — each round produces a fresh, anchored prompt." },
+          { "@type": "HowToStep", "name": "For Markdown docs, mark the source", "text": "Publish your Markdown folder (an Obsidian vault, for example) with Sagitnote and annotate the published pages — each mark carries its source file and line, so the assistant edits the .md itself." }
         ]
       },
       {
@@ -77,7 +78,23 @@
             "name": "Which AI coding assistants does this work with?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Any chat-based assistant — Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, or a plain chat with Claude, ChatGPT, or Gemini — because the output is ordinary Markdown you paste in. It works best with agentic setups that can read the XPath anchors directly, such as agents wired to the page through Chrome DevTools MCP."
+              "text": "Any chat-based assistant — Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, or a plain chat with Claude, ChatGPT, or Gemini — because the output is ordinary Markdown you paste in. And with Sagitnote's built-in MCP server (the Agent Bridge), Claude Code, Cursor, and any MCP-compatible client can read your marks directly — no pasting at all."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the assistant pull the feedback itself instead of me pasting a prompt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Sagitnote ships a built-in MCP server called the Agent Bridge. Enable it in the extension settings, create a personal API key, and add one config snippet to Claude Code, Cursor, or any MCP-compatible client. The agent then reads each mark itself — note, anchor, element text — edits your code, and replies to the mark or recolors it when done. The bridge is off by default, keys are revocable and stored only as hashes, agents announce themselves on the page, and they can't edit or delete your existing annotations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this work for Markdown files, like my Obsidian vault?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Publish your Markdown folder with Sagitnote's site publishing — Obsidian wikilinks, callouts, and math render to a normal site — and annotate the published pages. Each mark carries its source file and line, so an assistant connected over MCP (or reading the generated prompt) edits the .md file itself instead of the rendered page. Published Canvas boards work the same way, pointing back at the canvas node."
             }
           },
           {
@@ -85,7 +102,7 @@
             "name": "Is the Modification Prompts feature free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes — it's included in Sagitnote's free tier along with all ten annotation tools. Sagitnote is free after sign-up; Pro (US$6 for 1 month or US$50 for 1 year) only raises usage limits."
+              "text": "Yes — it's included in Sagitnote's free tier along with all ten annotation tools. Sagitnote is free after sign-up; Pro (US$6 for 1 month or US$50 for 1 year) only raises usage limits. The Agent Bridge (MCP) is also free for registered accounts."
             }
           },
           {
@@ -134,7 +151,7 @@
       </nav>
       <span class="section-label">Workflow Guide</span>
       <h1 class="lp-hero-title">How to give AI coding assistants visual feedback they can act on</h1>
-      <p class="lp-hero-lede">You can see exactly what's wrong. The trick is telling the model <em>where</em>, in a form it can resolve — here's the workflow, from screenshots to machine-anchored fix prompts.</p>
+      <p class="lp-hero-lede">You can see exactly what's wrong. The trick is telling the model <em>where</em>, in a form it can resolve — here's the workflow, from screenshots to machine-anchored fix prompts to a direct MCP connection, for live web pages and for your own Markdown docs.</p>
       <div class="lp-hero-actions">
         <a href="https://chromewebstore.google.com/detail/sagitnote/llajphjgjgmplakjdjoaghojmgogghic" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -144,9 +161,11 @@
       </div>
       <ul class="lp-chips">
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Free workflow</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Web pages &amp; Markdown docs</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Works with Claude Code, Cursor, Copilot…</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Output is plain Markdown</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>No data leaves your browser</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Built-in MCP server</li>
       </ul>
     </div>
   </header>
@@ -156,7 +175,7 @@
     <section class="section" style="padding-top:56px">
       <div class="container">
         <div class="lp-answer">
-          <strong>Quick answer:</strong> the most effective visual feedback for an AI coding assistant pairs <strong>a visual mark</strong> (what looks wrong) with <strong>a machine-readable anchor</strong> (which element, as an XPath or CSS selector) and <strong>a precise instruction</strong> (what to change). A screenshot alone makes the model guess the element; prose alone is ambiguous. The <a href="#workflow">workflow below</a> shows how to produce all three at once — free — with Sagitnote's <strong>Generate Modification Prompts</strong>.
+          <strong>Quick answer:</strong> the most effective visual feedback for an AI coding assistant pairs <strong>a visual mark</strong> (what looks wrong) with <strong>a machine-readable anchor</strong> (which element, as an XPath or CSS selector) and <strong>a precise instruction</strong> (what to change). A screenshot alone makes the model guess the element; prose alone is ambiguous. The <a href="#workflow">workflow below</a> shows how to produce all three at once — free — with Sagitnote's <strong>Generate Modification Prompts</strong> — and if you'd rather not paste at all, Sagitnote's built-in <strong>MCP server</strong> lets Claude Code, Cursor, and other agents read the marks themselves (<a href="#mcp">below</a>). It isn't limited to web pages, either — publish your Markdown docs (Obsidian included) through Sagitnote and marks point back at the source file and line (<a href="#markdown">below</a>).
         </div>
       </div>
     </section>
@@ -178,7 +197,7 @@
     <section class="section section-alt" id="approaches">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Three Approaches</span>
+          <span class="section-label">Four Approaches</span>
           <h2 class="section-title">From worst to best</h2>
         </div>
         <div class="lp-body-text lp-prose">
@@ -188,6 +207,8 @@
           <p>Open DevTools, inspect the element, copy its CSS selector or XPath, paste that with your instruction. Precise — and tedious enough that nobody does it for more than one or two issues per page.</p>
           <h3>3. Mark visually, export anchors automatically</h3>
           <p>This is the sweet spot: you point at the page the way your eyes already do — drawing on it — and software translates every mark into a selector-anchored instruction. That's exactly what Sagitnote's <strong>Generate Modification Prompts</strong> does; the rest of this page is that workflow.</p>
+          <h3>4. Connect the agent to your marks (MCP)</h3>
+          <p>The zero-paste option: Sagitnote's <strong>Agent Bridge</strong> is a built-in MCP server. Your coding agent connects once with a personal API key, then reads each new mark as data — your note, the anchor, the element text — makes the edit in your code, and reports back on the mark itself. The next review round needs no copying at all.</p>
         </div>
       </div>
     </section>
@@ -214,13 +235,14 @@
           </li>
           <li>
             <span class="lp-step-title">Paste into your assistant</span>
-            <p class="lp-step-desc">Works with <strong>Claude Code, Cursor, GitHub Copilot, Windsurf, Cline</strong>, or any chat assistant. For agentic setups, the XPath anchors are directly consumable: an agent with browser access (e.g. via <strong>Chrome DevTools MCP</strong>) can locate each anchor, verify it by the element text, and edit the surrounding component.</p>
+            <p class="lp-step-desc">Works with <strong>Claude Code, Cursor, GitHub Copilot, Windsurf, Cline</strong>, or any chat assistant. For agentic setups, the XPath anchors are directly consumable: an agent with browser access (e.g. via <strong>Chrome DevTools MCP</strong>) can locate each anchor, verify it by the element text, and edit the surrounding component. Or set up the direct connection once — Sagitnote's own <a href="#mcp">MCP server</a> — and skip pasting from round two on.</p>
           </li>
           <li>
             <span class="lp-step-title">Review, iterate</span>
             <p class="lp-step-desc">After the fix lands, reload and mark whatever's still off — each round produces a fresh prompt. Because your marks live on the page, the full issue list stays visible while you work through it.</p>
           </li>
         </ol>
+        <p style="margin-top:18px"><strong>Working on your own docs?</strong> <a href="#markdown">Publish your Markdown folder</a> — Obsidian included — and the same loop edits your source files instead of the page.</p>
       </div>
     </section>
 
@@ -265,6 +287,79 @@ Annotation (modification suggestion): Change copy to "Cancel anytime — no ques
       </div>
     </section>
 
+    <section class="section" id="mcp">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Hands-Free</span>
+          <h2 class="section-title">Or skip pasting: the built-in MCP server</h2>
+          <p class="section-sub">Sagitnote's Agent Bridge turns your marks into a live feed for AI coding assistants</p>
+        </div>
+        <div class="lp-body-text lp-prose">
+          <p><strong>MCP (Model Context Protocol)</strong> is the open standard that lets AI tools work with an app's data directly — and Sagitnote ships one. Enable the <strong>Agent Bridge</strong> in the extension settings, create a personal API key, and paste one config snippet into Claude Code, Cursor, or any MCP-compatible client. From then on, the assistant reads your marks itself: no exporting, no copying, no re-pasting.</p>
+          <h3>What the agent can do</h3>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px">
+            <li><strong>Read every mark with full context</strong> — your note, the selected text, the XPath or CSS anchor, and the element's actual text: exactly the triple from the workflow above, machine-readable on request.</li>
+            <li><strong>Open pages and read them</strong> in your browser — content outline, visible elements, marked regions — when it needs more than the marks.</li>
+            <li><strong>Edit your real source files</strong> — on pages you publish from a local folder (Markdown, HTML), every mark carries its source file and line number, so the agent fixes your actual files instead of guessing from the DOM.</li>
+            <li><strong>Close the loop</strong> — reply to each mark as "AI Assistant", recolor fixed marks (synced to all your devices), and wait for new marks as you draw them.</li>
+            <li><strong>Show its work</strong> — create marks where it made changes and save region screenshots, so you can see what it checked.</li>
+          </ul>
+          <h3>Setup, start to finish</h3>
+          <ol class="lp-steps">
+            <li>
+              <span class="lp-step-title">Enable the Agent Bridge</span>
+              <p class="lp-step-desc">Extension settings page → <strong>AI Agent Bridge (MCP)</strong> → turn it on. It's off by default; a registered (free) account is required.</p>
+            </li>
+            <li>
+              <span class="lp-step-title">Create an access key</span>
+              <p class="lp-step-desc">Name it (e.g. "My Claude Code") and copy the <code>wpz_…</code> key — it's shown once. Each tool gets its own key; revoke any of them instantly.</p>
+            </li>
+            <li>
+              <span class="lp-step-title">Paste one snippet into your MCP client</span>
+              <p class="lp-step-desc">The settings page shows a ready-made config — drop it into Claude Code's <code>.mcp.json</code>, Cursor's MCP settings, or any HTTP-transport MCP client, replacing the placeholder with your key.</p>
+            </li>
+          </ol>
+          <p>Then annotate as usual — ask the agent to check your marks when you're ready, or let it wait for new ones as you draw. <a href="docs/en/ai-agent-bridge.html">Full tool list, config snippet, and safety details →</a></p>
+          <h3>Safety rails</h3>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px">
+            <li><strong>Your data only.</strong> Connected agents work strictly inside your own account — they can never see another user's annotations.</li>
+            <li><strong>Keys are hashed and revocable.</strong> Only a hash is stored server-side; revoking a key cuts access off immediately.</li>
+            <li><strong>Agents announce themselves.</strong> A page shows a notice while an AI assistant is reading it or marking it — no silent background edits.</li>
+            <li><strong>Writes are capped.</strong> At most 20 marks per request through a short, extension-controlled write window — agents can't edit or delete your existing annotations.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="markdown">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Your Own Docs</span>
+          <h2 class="section-title">Obsidian &amp; Markdown: feedback that lands in your files</h2>
+          <p class="section-sub">Publish your vault with Sagitnote, mark the pages — every mark points back at its source line</p>
+        </div>
+        <div class="lp-body-text lp-prose">
+          <p>Web pages are only half the story. If your writing lives as <strong>Markdown — an Obsidian vault, a docs folder, a knowledge base</strong> — the painful part isn't the writing, it's the review: "check chapter 3" dies in a folder of two hundred files, and once rendered to HTML, the page no longer maps to your files.</p>
+          <p>Sagitnote closes that gap. Publish the folder with <a href="docs/en/site-publishing.html">site publishing</a> — Obsidian wikilinks, callouts, and math render to a normal site, and Canvas boards become pages — then annotate the published pages. Every mark is stamped with where it came from in your source: <strong>the file and the line</strong>.</p>
+          <pre class="lp-code">{
+  "type": "highlight",
+  "comment": "Out of date — describe the new export flow instead",
+  "selected_text": "Exports go through the legacy pipeline.",
+  "src_file": "/Manual/Export.md",
+  "src_line": 87,
+  "selector": "article > section:nth-child(3) > p:nth-of-type(2)"
+}</pre>
+          <p class="lp-code-caption">Illustrative shape of a mark on a published Markdown page (trimmed). <code>src_file</code> and <code>src_line</code> point into your vault — the assistant edits the file, not the page.</p>
+          <p>That's exactly the address an assistant needs. Connected over <a href="#mcp">MCP</a> — or reading the generated prompt, which carries the same source lines — it opens <code>/Manual/Export.md</code>, checks that line 87 still matches the marked sentence, and fixes the Markdown itself. Marks on a published <code>.canvas</code> board point back at the canvas node the same way.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px">
+            <li><strong>1. Publish the vault.</strong> Pick the folder in Sagitnote's site publishing; your Markdown becomes a private, link-gated site.</li>
+            <li><strong>2. Mark the pages.</strong> Highlight the stale sentence, box the broken list, write what you want in the note.</li>
+            <li><strong>3. Let the assistant edit the source.</strong> It reads each mark's file and line, verifies the text still matches, and fixes your .md — Obsidian shows the change on the next refresh, and republishing updates the site.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="tips">
       <div class="container">
         <div class="section-header">
@@ -300,11 +395,19 @@ Annotation (modification suggestion): Change copy to "Cancel anytime — no ques
           </details>
           <details class="faq-item">
             <summary>Which AI coding assistants does this work with?</summary>
-            <p>Any chat-based assistant — Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, or a plain chat with Claude, ChatGPT, or Gemini — because the output is ordinary Markdown you paste in. It works best with agentic setups that can read the XPath anchors directly, such as agents wired to the page through Chrome DevTools MCP.</p>
+            <p>Any chat-based assistant — Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, or a plain chat with Claude, ChatGPT, or Gemini — because the output is ordinary Markdown you paste in. And with Sagitnote's built-in MCP server (the Agent Bridge), Claude Code, Cursor, and any MCP-compatible client can read your marks directly — no pasting at all.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can the assistant pull the feedback itself instead of me pasting a prompt?</summary>
+            <p>Yes. Sagitnote ships a built-in MCP server called the Agent Bridge. Enable it in the extension settings, create a personal API key, and add one config snippet to Claude Code, Cursor, or any MCP-compatible client. The agent then reads each mark itself — note, anchor, element text — edits your code, and replies to the mark or recolors it when done. The bridge is off by default, keys are revocable and stored only as hashes, agents announce themselves on the page, and they can't edit or delete your existing annotations.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does this work for Markdown files, like my Obsidian vault?</summary>
+            <p>Yes. Publish your Markdown folder with Sagitnote's site publishing — Obsidian wikilinks, callouts, and math render to a normal site — and annotate the published pages. Each mark carries its source file and line, so an assistant connected over MCP (or reading the generated prompt) edits the .md file itself instead of the rendered page. Published Canvas boards work the same way, pointing back at the canvas node.</p>
           </details>
           <details class="faq-item">
             <summary>Is the Modification Prompts feature free?</summary>
-            <p>Yes — it's included in Sagitnote's free tier along with all ten annotation tools. Sagitnote is free after sign-up; Pro (US$6 for 1 month or US$50 for 1 year) only raises usage limits.</p>
+            <p>Yes — it's included in Sagitnote's free tier along with all ten annotation tools. Sagitnote is free after sign-up; Pro (US$6 for 1 month or US$50 for 1 year) only raises usage limits. The Agent Bridge (MCP) is also free for registered accounts.</p>
           </details>
           <details class="faq-item">
             <summary>Does it work on any website?</summary>
@@ -335,6 +438,16 @@ Annotation (modification suggestion): Change copy to "Cancel anytime — no ques
             <span class="lp-related-tag">How-to</span>
             <span class="lp-related-title">Annotate Word Documents Online</span>
             <span class="lp-related-desc">Import .docx, mark it up, share a link — reviewers install nothing</span>
+          </a>
+          <a class="lp-related-card" href="docs/en/ai-agent-bridge.html">
+            <span class="lp-related-tag">Docs</span>
+            <span class="lp-related-title">AI Agent Bridge (MCP)</span>
+            <span class="lp-related-desc">Connect Claude Code, Cursor, or any MCP client to your marks</span>
+          </a>
+          <a class="lp-related-card" href="docs/en/site-publishing.html">
+            <span class="lp-related-tag">Docs</span>
+            <span class="lp-related-title">Publishing a Local Site</span>
+            <span class="lp-related-desc">Turn a Markdown or HTML folder into a site you can annotate</span>
           </a>
         </div>
       </div>

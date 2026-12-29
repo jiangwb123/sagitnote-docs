@@ -435,6 +435,22 @@ a:hover { color: var(--accent-hover); }
   padding: 1px 6px;
 }
 
+/* Block-level code snippet (AI Agent Bridge page: MCP config JSON) */
+.docs-code-block {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+}
+.docs-code-block pre {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.docs-code-block code { font-family: inherit; }
+
 /* ---------- Tables ---------- */
 
 .doc-table-wrap {

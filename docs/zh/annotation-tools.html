@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>网页标注工具 — Sagitnote 帮助文档</title>
-  <meta name="description" content="Sagitnote（天箭批注）控制面板全解：文本高亮、箭头、矩形框、截图、自由线条、文字批注、元素标记、标注列表抽屉与更多菜单。">
+  <meta name="description" content="Sagitnote（天箭批注）控制面板全解：文本高亮、箭头、矩形框、椭圆、截图、自由线条、文字批注、元素标记、标注列表抽屉与更多菜单。">
   <link rel="canonical" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/annotation-tools.html">
   <link rel="alternate" hreflang="en" href="https://jiangwb123.github.io/sagitnote-docs/docs/en/annotation-tools.html">
   <link rel="alternate" hreflang="zh" href="https://jiangwb123.github.io/sagitnote-docs/docs/zh/annotation-tools.html">
@@ -60,7 +60,7 @@
         <h2 class="docs-h2" id="panel">控制面板一览</h2>
         <p>Sagitnote 在页面上激活后，控制面板悬浮于内容之上。拖动左缘把手可移到任意位置；点 <strong>—</strong> 可最小化成小标签，阅读时不再遮挡。</p>
         <figure class="docs-figure">
-          <img class="docs-figure-img docs-figure-img--natural" src="../assets/img/en/tools-toolbar-anatomy.png" width="90" height="735" alt="Sagitnote 控制面板工具栏">
+          <img class="docs-figure-img docs-figure-img--natural" src="../assets/img/en/tools-toolbar-anatomy.png" width="105" height="705" alt="Sagitnote 控制面板工具栏">
           <figcaption><strong>图 1</strong> — 控制面板：拖动把手、最小化、撤销、工具按钮、线宽、颜色、样式、自动、浏览与更多（⋯）菜单。</figcaption>
         </figure>
         <div class="doc-table-wrap">
@@ -70,7 +70,7 @@
               <tr><td>⠿ 把手</td><td>拖动可在页面上任意移动面板；拖到屏幕右缘或下缘过半时，面板会自动切换横排/竖排布局。</td></tr>
               <tr><td>— 最小化</td><td>把面板收成小标签，再点恢复。</td></tr>
               <tr><td>↶ 撤销</td><td>撤销刚创建的标注（也可用 <kbd class="docs-kbd">Ctrl</kbd>+<kbd class="docs-kbd">Z</kbd>）。</td></tr>
-              <tr><td>工具按钮</td><td>箭头、旗帜、矩形框、图片矩形、页面截图、自由线条、文字批注、元素标记。</td></tr>
+              <tr><td>工具按钮</td><td>箭头、旗帜、矩形框、椭圆、页面截图、自由线条、文字批注、元素标记。</td></tr>
               <tr><td>线宽</td><td>绘图工具的线条粗细（1–5 px）；也决定文字批注的字号。</td></tr>
               <tr><td><strong>A</strong> 颜色</td><td>新标注使用的当前颜色。</td></tr>
               <tr><td>样式组</td><td>文字高亮样式：填充、边框、下划线、波浪线、字色。</td></tr>
@@ -121,11 +121,11 @@
         <h3 class="docs-h3" id="tool-rect-frame">矩形框</h3>
         <p>拖动画出一个矩形框，圈住任何内容——一段话、一个价格、一张照片——表示"看这里"。</p>
 
-        <h3 class="docs-h3" id="tool-image-rect">图片矩形</h3>
-        <p>只对图片生效：启用该工具后，把鼠标移到图片上（光标变为十字），在图片上拖拽即可画出一个实线矩形框。Sagitnote 会记住这张图片——开启设置里的<strong>自动保存图片</strong>（默认开启）时还会把图片存到本地，即使图片日后失效或变更，你的标注依然稳定。</p>
+        <h3 class="docs-h3" id="tool-ellipse">椭圆</h3>
+        <p>拖拽画出一个椭圆描边，内切于你扫过的区域。按住 <kbd class="docs-kbd">Shift</kbd> 拖拽可约束为正圆。椭圆即使细线也容易选中——线上叠了一条很宽的透明命中区，靠近悬停就能打开它。与矩形框、自由线条一样，椭圆使用「默认样式」弹层里设置的<strong>线型</strong>（实线/虚线）。</p>
 
         <h3 class="docs-h3" id="tool-page-screenshot">页面截图</h3>
-        <p>拖拽框选页面的任意区域，Sagitnote 会把它截成图片批注。如果框选区域超过一屏，会自动滚动拼接截取，长区块也能一次框完。截图随标注一起保存，在列表抽屉和标注管理器中显示缩略图。</p>
+        <p>拖拽框选页面的任意区域，Sagitnote 会把它截成截图标注。如果框选区域超过一屏，会自动滚动拼接截取，长区块也能一次框完。截图随标注一起保存，在列表抽屉和标注管理器中显示缩略图。</p>
 
         <h3 class="docs-h3" id="tool-freehand">自由线条</h3>
         <p>用鼠标或手写笔随手画——圈个错别字、勾个重点、画个示意图都行。</p>
@@ -137,8 +137,8 @@
         <p>在页面上移动鼠标，Sagitnote 会框出完整的元素——按钮、图片、卡片、链接。点击即标记该元素。相比手绘图形，元素标记在页面布局变化时更稳固。</p>
 
         <figure class="docs-figure">
-          <img class="docs-figure-img" src="../assets/img/en/tools-draw-examples.png" width="1440" height="900" alt="页面上的箭头、矩形与自由绘制示例">
-          <figcaption><strong>图 3</strong> — 绘图工具示例：箭头、矩形框与手绘圈注。</figcaption>
+          <img class="docs-figure-img" src="../assets/img/en/tools-draw-examples.png" width="1440" height="900" alt="页面上的椭圆、矩形框、手绘圈注与箭头示例">
+          <figcaption><strong>图 3</strong> — 绘图工具示例：标题上的椭圆、段落外的矩形框、短语的手绘圈注与一支箭头。</figcaption>
         </figure>
       </section>
 
@@ -150,15 +150,14 @@
 
       <section class="docs-section">
         <h2 class="docs-h2" id="popups">批注弹窗</h2>
-        <p>带批注内容的标注会显示一张批注卡片。点卡片右上角的 <strong>✕</strong> 可将其收起——本次访问内不再自动弹出，标注本身不受影响。</p>
-        <p>卡片收起后，标记上会留一个小气泡图标：</p>
+        <p>标注附带的批注有两种呈现方式：<strong>悬停提示</strong>，或钉在页面上的<strong>常显卡片</strong>。常显卡片右上角有 <strong>✕</strong> 按钮——点一下即可把卡片收开。收起只在本次访问内生效：刷新页面后卡片会重新出现。</p>
+        <p>批注弹窗不在屏幕上时，带批注的标记会显示一个小<strong>气泡图标</strong>：</p>
         <ul class="docs-list">
           <li><strong>文字高亮</strong> — 气泡紧跟在高亮文字之后。</li>
           <li><strong>图形标记</strong>（箭头、矩形框、截图等）— 气泡出现在标记旁（多为右上角）。</li>
-          <li><strong>图片批注</strong>（整图标注）— 复用图片旁的画笔图标。</li>
         </ul>
-        <p>点击气泡即可重新打开批注；桌面设备上悬停气泡还能快速预览内容。重新保存标注也会让卡片重新出现。</p>
-        <p>想一次清空所有卡片？工具栏上的 <strong>💬 弹窗开关</strong>可一键关闭页面上所有已打开的批注卡片——该开关状态会被记住。</p>
+        <p>点击气泡即可重新打开批注。桌面设备上<strong>悬停</strong>气泡还能快速预览——批注、作者与标签一目了然。（触屏设备跳过悬停预览，点按直接打开完整弹窗。）</p>
+        <p>想一次收起所有卡片？用面板上的 <strong>💬 弹窗开关</strong>——"关闭所有批注弹窗"。开关状态会被记住：如果你更喜欢干净的页面，下次访问仍是收起状态。编辑批注并保存后，其卡片会重新出现，方便你查看结果。</p>
       </section>
 
       <section class="docs-section">

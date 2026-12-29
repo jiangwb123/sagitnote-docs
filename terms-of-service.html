@@ -42,7 +42,7 @@
   <main class="legal-main">
     <span class="legal-kicker">Legal</span>
     <h1 class="legal-title">Terms of Service</h1>
-    <p class="legal-updated"><strong>Last updated: October 12, 2026</strong></p>
+    <p class="legal-updated"><strong>Last updated: December 13, 2026</strong></p>
 
     <div class="legal-toc">
       <div class="legal-toc-title">Contents</div>
@@ -75,11 +75,13 @@
       <ul>
         <li><strong>Web annotation</strong>: create text highlights, text notes, arrows, rectangles, freehand drawings, image annotations, and more on web pages</li>
         <li><strong>Annotation management</strong>: view, edit, search, sort, and delete annotations in the extension's management panel</li>
-        <li><strong>Cross-device sync</strong> (account required): sync annotation data across devices signed in to the same account</li>
+        <li><strong>Cross-device sync</strong> (registered account required): sync annotations, pages, documents, and related data across devices signed in to the same registered account</li>
         <li><strong>Page snapshots</strong>: save HTML snapshots of pages, in a reader mode (main-content extraction) or full-page mode</li>
         <li><strong>Documents</strong>: create and manage rich-text documents inside the extension</li>
         <li><strong>Folder management</strong>: organize pages and documents into folders</li>
-        <li><strong>Annotation sharing</strong>: share annotations with others for viewing or collaboration via share links</li>
+        <li><strong>Annotation sharing</strong>: share annotations on self-created documents, document snapshots, or published local sites with others for viewing or collaboration via share links</li>
+        <li><strong>Local site publishing</strong> (subject to plan eligibility): publish local HTML or Markdown folders as accessible, collaboratively annotatable web pages via tunnel or cloud hosting</li>
+        <li><strong>AI agent bridge (MCP)</strong> (optional, disabled by default): connect your own MCP-compatible AI assistants to your own annotation library through a personal API key issued to your account. Agents act on your behalf and within the scope of your own data; this feature can be disabled and its keys revoked at any time in the extension's settings</li>
         <li><strong>Data export</strong>: export annotations as JSON, CSV, Markdown, HTML, and other formats</li>
         <li><strong>Image management</strong>: local and cloud storage for images referenced in annotations</li>
         <li><strong>Issue feedback</strong>: submit problems, feature suggestions, and feedback through the built-in feedback system (a self-hosted open-source Apache Answer instance, entered via SSO)</li>
@@ -106,14 +108,13 @@
 
       <h2 id="accounts">2. Accounts</h2>
 
-      <h3>2.1 Registration</h3>
+      <h3>2.1 Account types and registration</h3>
 
       <ul>
-        <li>You must register an account to use the core features of the service</li>
-        <li>When registering you must provide accurate and complete information (a login username and a valid email address) and keep it up to date</li>
-        <li>You must be at least 16 years old to register. If you are under 16, do not register for or use this service</li>
+        <li><strong>Registered accounts</strong>: you may create a registered account using an email address or via Google / GitHub sign-in to access cross-device cloud sync, ongoing server-side data retention, and the full feature set of your plan. When registering, you must provide accurate and complete information (a login username and a valid email address) and keep it up to date. Each email address may register only one account</li>
+        <li><strong>Anonymous accounts (single-device use; no cloud sync)</strong>: if you have not signed in after installing or updating the extension, the system automatically assigns an anonymous account to your browser so you can use local annotation features on that device and try document "Page mark" and sharing during a limited trial period (currently 20 days from creation). An anonymous account has no email address or login password, cannot be signed in to on another device, <strong>does not provide cross-device cloud sync, and is strictly for single-device use</strong>. To protect your data and enable cross-device sync, <strong>we strongly recommend registering and using a regular account</strong>; upon registration, your existing local data is automatically associated with your registered account</li>
+        <li>You must be at least 16 years old to register for or use the service. If you are under 16, do not register for or use this service</li>
         <li>The service is not directed to children under 13, and we do not knowingly collect personal information from children under 13 (see the Privacy Policy for details)</li>
-        <li>Each email address can register only one account</li>
       </ul>
 
       <h3>2.2 Account security</h3>
@@ -125,22 +126,24 @@
         <li>We will never ask you to provide your password through unofficial channels</li>
       </ul>
 
-      <h3>2.3 Account termination</h3>
+      <h3>2.3 Account termination and data cleanup</h3>
 
       <ul>
         <li>You may stop using the service at any time and request account deletion by contacting us</li>
-        <li><strong>Termination for cause</strong>: we reserve the right to suspend or terminate your account, with immediate effect, if:
+        <li><strong>Suspension, disabling, or termination for cause</strong>: we and our administrators reserve the right, without prior notice, to immediately remove offending content, restrict features, or suspend, disable, or permanently terminate your account (including both anonymous and registered accounts) if:
           <ul>
-            <li>You violate these Terms</li>
+            <li>You violate these Terms (including, without limitation, the content rules, self-created document standards, sharing responsibilities, or anti-tampering requirements in Section 3)</li>
+            <li>You publish, store, or share unlawful, phishing, fraudulent, malicious, or seriously infringing content</li>
             <li>You provided false, inaccurate, or incomplete information</li>
-            <li>Your conduct may create legal risk for us or third parties</li>
+            <li>Your conduct may create legal, security, or reputational risk for us or third parties</li>
             <li>The account was created in bulk, through automated means, or by circumventing verification or registration limits, or is used to abuse quotas or service limits</li>
           </ul>
         </li>
-        <li><strong>Inactivity-based termination</strong>: if an account without an active paid plan has no login for more than 12 consecutive months, we may terminate it for inactivity. Accounts with an active paid plan are not subject to this clause during the plan term. Before deleting an inactive account's server-side data, we will send at least one notice to the account's email address at least 30 days in advance; logging in during that period keeps the account active and its data intact</li>
+        <li><strong>Inactivity-based termination of registered accounts</strong>: if a registered account without an active paid plan has no login for more than 12 consecutive months, we may terminate it for inactivity. Registered accounts with an active paid plan are not subject to this clause during the plan term. Before deleting an inactive registered account's server-side data, we will send at least one notice to the account's email address at least 30 days in advance; logging in during that period keeps the account active and its data intact</li>
+        <li><strong>Server-side data cleanup for inactive anonymous accounts (over 20 days)</strong>: anonymous accounts cannot use cross-device cloud sync and are for single-device use only. Local annotations you create on ordinary web pages remain exclusively in your browser's local storage and are not automatically synced to our servers, so they are not subject to server-side cleanup. However, if you use an anonymous account to create share links or open self-created documents via "Page mark" (causing those documents and their page annotations to be stored on our servers), <strong>and the anonymous account remains unused for more than 20 consecutive days (measured from its last recorded activity or creation date, without being converted into a registered account), we reserve the right — depending on server disk capacity and operational conditions — to directly and permanently purge all server-side data associated with that anonymous account (primarily shared links and related records, and synced self-created documents and their page annotations)</strong>, upon which any associated share links permanently stop working. Because anonymous accounts have no email address on file, no advance notice can be sent before cleanup and purged server-side data cannot be recovered. To avoid server-side cleanup due to inactivity and to unlock cross-device cloud sync, <strong>we strongly recommend registering and using a regular account</strong></li>
         <li>We will not immediately reassign a terminated account's username or email address to new users</li>
-        <li>After termination we will delete your server-side data within a reasonable period (usually no more than 30 days)</li>
-        <li>Termination does not automatically delete local data on your device (you can clear it by uninstalling the extension)</li>
+        <li>After a registered account is terminated, we will delete your server-side data within a reasonable period (usually no more than 30 days)</li>
+        <li>Account termination, disabling, or server-side cleanup of an anonymous account does not automatically delete local data stored on your device (you can clear local data through your browser's storage settings or by uninstalling the extension)</li>
       </ul>
 
       <h2 id="conduct">3. User Conduct</h2>
@@ -155,29 +158,32 @@
         <li>Upload, store, or share any illegal, infringing, defamatory, obscene, discriminatory, threatening, or otherwise inappropriate content</li>
         <li>Interfere with or disrupt the service or the servers and networks connected to it</li>
         <li>Attempt to circumvent any security feature or access-control mechanism of the service</li>
-        <li>Access or operate the service through automated means (bots, crawlers, scripts, etc.) beyond normal personal use</li>
+        <li>Access or operate the service through automated means (bots, crawlers, scripts, etc.) beyond normal personal use. This does not restrict use of the AI agent bridge described in §1.1 when performed through the official bridge with an API key issued to your own account and acting on your behalf — agents remain bound by all other rules in this section, and you are responsible for your agents' actions</li>
         <li>Impersonate others or misrepresent your relationship with any person or entity</li>
         <li>Use the service to send spam, conduct phishing, or engage in other fraudulent activity</li>
         <li>Use the service in any way that may create legal liability for us</li>
         <li>You represent that you are not barred from using the service under applicable export control and sanctions laws (such as the U.S. Export Administration Regulations, OFAC sanctions, or the EU dual-use regulation), and that your use of the service complies with such laws</li>
       </ul>
 
-      <h3>3.2 Content responsibility</h3>
+      <h3>3.2 Content responsibility and self-created documents</h3>
 
       <ul>
-        <li>You bear full responsibility for all content you create, upload, store, or share through the service (including annotation text, comments, tags, document content, snapshots, and questions and comments in the feedback system)</li>
-        <li>You represent and warrant that you own or have obtained the necessary rights to all content you create and share</li>
-        <li>We do not review or monitor user-created content and are not responsible for its legality, accuracy, or appropriateness</li>
-        <li>If you find that another user's content infringes your rights, notify us through our contact channels. Copyright holders may submit takedown notices through our <a href="dmca.html">Copyright Complaints (DMCA) procedure</a></li>
+        <li>You bear sole and full legal responsibility for all content you create, import, upload, store, publish, or share through the service (including annotation text, comments, tags, self-created documents, document snapshots, published local sites, image attachments, and questions and comments in the feedback system)</li>
+        <li><strong>Compliance requirements for self-created documents</strong>: all <strong>self-created documents</strong> that you author, edit, import, or render as web pages inside the extension (including body text, embedded images, hyperlinks, imported PDF/Word/HTML/Markdown files, and document snapshots derived therefrom) must strictly comply with applicable laws and these Terms. <strong>You must not create, store, embed, or distribute any unlawful or prohibited content in self-created documents — in particular, phishing content (such as spoofed login, verification, payment, customer-support, or official notice pages designed to harvest credentials or sensitive data), fraudulent schemes, malicious scripts or redirects to malicious/phishing sites, obscene or violent/extremist material, harassment or defamation, or unauthorized infringing or third-party personal data</strong>. This prohibition applies regardless of whether the self-created document has been shared publicly</li>
+        <li>You represent and warrant that you own or have obtained all necessary legal rights to all content you create and share</li>
+        <li>We do not proactively pre-screen or generally monitor user-created content and make no warranty as to its legality, accuracy, or appropriateness</li>
+        <li>If you believe another user's content infringes your rights or violates applicable law or these Terms, notify us through the page report entry or our contact channels. Copyright holders may submit takedown notices through our <a href="dmca.html">Copyright Complaints (DMCA) procedure</a></li>
       </ul>
 
-      <h3>3.3 Responsibility for the sharing feature</h3>
+      <h3>3.3 Responsibility for sharing and notice banner</h3>
 
       <ul>
-        <li>The sharing feature lets you share annotations with others via share links. You bear full responsibility for what you share and for your sharing activity</li>
-        <li>Viewers receive an anonymous temporary identity; your viewers' personal information is not automatically collected</li>
-        <li>Sharing of page snapshots (HTML copies of third-party page content) is <strong>disabled by default</strong>. You can share self-created documents and document snapshots</li>
-        <li>You must not share annotations containing other people's personal or sensitive information, or copyrighted content (without authorization)</li>
+        <li><strong>Full publisher responsibility</strong>: the sharing feature lets you share self-created documents, document snapshots, published local sites, and related annotations with others via share links. You bear sole and full legal responsibility for all content you upload, publish, or share, for your sharing activities, and for all legal consequences arising therefrom</li>
+        <li><strong>Prohibition on unlawful or prohibited shared content</strong>: you must not upload, publish, or distribute through the sharing feature any content that violates applicable laws, public order, or these Terms — including, without limitation, phishing, fraud, impersonation of official institutions or third-party brands, malware or malicious redirects, infringement of intellectual property, privacy, reputation, or trade-secret rights, obscene, violent, terrorist, hateful, or child-endangering material, or unauthorized disclosure of another person's personal or sensitive information</li>
+        <li><strong>Notice banner and source identification on shared pages</strong>: to inform visitors and mitigate phishing, impersonation, and abuse risks, <strong>except for users on an active Pro (paid) plan, visitor-accessible shared pages created by anonymous accounts and Free-tier accounts automatically display a conspicuous top notice banner and source identifier</strong> informing visitors that the page is user-published content whose content is the publisher's own responsibility, together with a report entry. Shared pages belonging to active Pro-plan users do not display this notice banner by default (subject to the plan configuration currently in effect); however, all content across all tiers remains fully subject to these Terms and to the reporting and enforcement procedures in Section 3.5</li>
+        <li><strong>No hiding or tampering with the notice banner</strong>: where a shared page displays a notice banner or source identifier under these Terms, you must not use custom CSS, scripts, or any other technical means to conceal, obscure, alter, or remove the notice banner, source identifier, or report entry. Upon automated detection or manual confirmation of circumvention or tampering, we may reject hosting, block page display, directly delete the offending content, or disable your account</li>
+        <li>Viewers receive an anonymous temporary identity; viewers' personal information is not automatically collected</li>
+        <li>Sharing of web-page snapshots (HTML copies of third-party web content) is <strong>disabled by default</strong>. You may share self-created documents, document snapshots, and eligible published local sites</li>
         <li>If a viewer creates content through the collaborative annotation feature, that content is stored under your account and you are responsible for managing it</li>
         <li>We are not responsible for how viewers use, spread, or misuse shared content</li>
       </ul>
@@ -189,6 +195,22 @@
         <li>When annotating third-party websites, you must continue to comply with those websites' own terms of service</li>
         <li>We are not responsible for any consequences arising from your violation of third-party websites' terms</li>
         <li>The technical implementation of the service does not bypass website access controls, paywalls, or login walls</li>
+      </ul>
+
+      <h3>3.5 Website publishing and abuse enforcement</h3>
+
+      <ul>
+        <li>The site-publishing feature lets you publish your own local files or documents as web pages through our server, <strong>for the purpose of annotation and sharing collaboration — not as general-purpose web hosting</strong>. You bear sole and full responsibility for everything you publish and must not use this feature to host phishing, fraud, malware distribution, unlawful content, or any content that impersonates third parties or misleads visitors about its origin</li>
+        <li>Visitor-accessible pages shared or published through the service display a source notice banner and report entry according to the publisher's account tier and system configuration (displayed by default for anonymous and Free-tier accounts, and not displayed by default for active Pro-plan accounts; see Section 3.3)</li>
+        <li><strong>Administrator authority to delete content or disable accounts</strong>: visitors and third parties may report content that violates these Terms via the report entry or our contact channels, and we may also identify violations through automated safety checks or operational review. <strong>Where shared or published content (including share links, self-created documents, document snapshots, or published local sites) is confirmed or reasonably believed to violate these Terms — including unlawful content, phishing, fraud, malware, infringement, or tampering with the source notice banner — our administrators reserve the right, without prior notice and commensurate with the nature and severity of the violation, to take one or more of the following actions</strong>:
+          <ul>
+            <li>Immediately block access to, suspend, or <strong>directly delete</strong> the offending shared content, self-created documents, published sites, and associated server-side data;</li>
+            <li>Restrict or revoke sharing, publishing, or other features on the account;</li>
+            <li><strong>Directly suspend, disable, or permanently terminate the offending account</strong> (whether anonymous or registered), without refund of any prepaid fees pursuant to Section 5.3;</li>
+            <li>Retain minimal enforcement records as necessary to prevent recurrence and cooperate with judicial or regulatory authorities where required by applicable law.</li>
+          </ul>
+        </li>
+        <li>Enforcement actions taken under this section are based on compliance with these Terms and platform safety. If you believe a removal, block, or account restriction was made in error, you may submit a written appeal with supporting explanation via the contact channels in Section 14, and we will review it within a reasonable time</li>
       </ul>
 
       <h2 id="ip">4. Intellectual Property</h2>
@@ -237,8 +259,9 @@
             <tr><td>Cloud storage (images / snapshots / documents combined)</td><td>100 MB</td><td>20 GB</td></tr>
             <tr><td>Active shares (per account)</td><td>3</td><td>200</td></tr>
             <tr><td>Reply pool per shared page</td><td>20</td><td>200</td></tr>
+            <tr><td>Source &amp; risk notice banner on shared pages</td><td>Shown (also applies to anonymous accounts)</td><td>Hidden by default (content rules &amp; reporting still apply)</td></tr>
             <tr><td>Export formats</td><td>JSON / CSV / Markdown</td><td>JSON / CSV / Markdown / HTML</td></tr>
-            <tr><td>Cloud sync / sharing &amp; collaboration / image cloud upload</td><td>Included (subject to daily creation caps)</td><td>Included (higher daily caps)</td></tr>
+            <tr><td>Cloud sync / sharing &amp; collaboration / image cloud upload</td><td>Included (registered account required; subject to daily creation caps)</td><td>Included (higher daily caps)</td></tr>
           </tbody>
         </table>
       </div>
@@ -257,11 +280,11 @@
       <h3>5.3 Refund policy</h3>
 
       <ul>
-        <li><strong>Refund process</strong>: you can submit a refund request by contacting us or in-app; once the request is approved after review, the refund is returned by Waffo Pancake via the original payment method, and upon approval the corresponding service entitlements (plan tier and related features) are reclaimed</li>
-        <li>EU consumers have the statutory right to withdraw within 14 days of completing payment (subject to statutory exceptions); such withdrawal requests will be handled in accordance with the law</li>
-        <li>Unless applicable law requires otherwise, plan fees already paid are non-refundable</li>
-        <li>If a plan is downgraded or terminated early (for example, an approved refund), you can continue using the current tier until the end of the period you have already paid for</li>
-        <li>No prepayment will be refunded where your account is terminated for violating these Terms</li>
+        <li><strong>Refund requests (14-day window)</strong>: paid plans can request a refund within 14 days of completing payment, by contacting us or in-app; once the request is approved after review, the refund is returned by Waffo Pancake via the original payment method, and upon approval the corresponding service entitlements (plan tier and related features) are reclaimed. This review-based window does not by itself create an unconditional refund entitlement</li>
+        <li><strong>EU/EEA/UK statutory withdrawal</strong>: consumers in the European Union, the European Economic Area, and the United Kingdom have a statutory right to withdraw unconditionally within 14 days of completing payment — no reason and no approval needed (subject to statutory exceptions, for example where you have expressly consented to immediate performance of digital content and acknowledged thereby losing the withdrawal right); such withdrawal requests will be handled in accordance with the law</li>
+        <li>Outside the statutory withdrawal above, and unless applicable law requires otherwise, plan fees already paid are non-refundable</li>
+        <li>If a plan is downgraded or terminated early (for example, an approved refund or a statutory withdrawal), you can continue using the current tier until the end of the period you have already paid for</li>
+        <li>No prepayment will be refunded where your account is disabled or terminated for violating these Terms</li>
       </ul>
 
       <h3>5.4 Free tier</h3>

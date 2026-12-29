@@ -57,13 +57,13 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Screenshots &amp; Image Rectangles</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
+        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Page Screenshots</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="ai-agent-bridge.html">AI Agent Bridge (MCP)</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="site-publishing.html">Publishing a Local Site</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
       </div>
 
       
       <section class="docs-section">
         <h2 class="docs-h2" id="what">What can be shared</h2>
-        <p>Sharing works on <strong>your own documents</strong> and <strong>document snapshots</strong> — pages whose annotations are worth passing on to someone else. Ordinary web pages stay private: their annotations stay in your library only.</p>
+        <p>Sharing works on <strong>your own documents</strong>, <strong>document snapshots</strong>, and <strong>published local sites</strong> (see <a href="site-publishing.html">Publishing a Local Site</a>) — pages whose annotations are worth passing on to someone else. Ordinary web pages stay private: their annotations stay in your library only.</p>
         <div class="docs-callout docs-callout--note">
           <span class="docs-callout-icon">ℹ</span>
           <div class="docs-callout-body">
@@ -81,7 +81,7 @@
           </li>
           <li>
             <div class="doc-step-title">Set permissions</div>
-            <div class="doc-step-body"><p>Choose what recipients can do: <strong>view</strong>, <strong>annotate</strong>, <strong>reply</strong>, <strong>edit</strong>. View is pre-selected; mix and match the rest.</p></div>
+            <div class="doc-step-body"><p>Choose what recipients can do: <strong>view</strong>, <strong>annotate</strong> (create their own marks), <strong>reply</strong> to annotations, and <strong>edit</strong> others' annotations (change or remove marks left by other people). View is pre-selected; mix and match the rest.</p></div>
           </li>
           <li>
             <div class="doc-step-title">Protect it (optional)</div>
@@ -89,7 +89,7 @@
           </li>
           <li>
             <div class="doc-step-title">Set an expiry</div>
-            <div class="doc-step-body"><p>Pick how long the link stays valid: 1, 3, 7, 15, or 30 days (7 by default). Once the link expires, it stops working.</p></div>
+            <div class="doc-step-body"><p>Pick how long the link stays valid: 1, 3, 7, 15, or 30 days by default — 7 days is pre-selected, and the exact options depend on your plan. Every link expires automatically; new links can't be permanent.</p></div>
           </li>
           <li>
             <div class="doc-step-title">Share it</div>
@@ -111,15 +111,21 @@
       </section>
 
       <section class="docs-section">
-        <h2 class="docs-h2" id="replies">Replies from collaborators</h2>
-        <p>When someone annotates or replies on a shared document, their contributions appear on the page itself the next time <strong>you</strong> open it — with the author's name. From there you can reply inline, keeping the whole discussion attached to the document. If a page contains annotations from other accounts that you want to claim as your own, the drawer's <strong>Claim All as Mine</strong> action reassigns every annotation on that page to you (one-way; applies to one page at a time).</p>
+        <h2 class="docs-h2" id="replies">Live updates &amp; replies</h2>
+        <p>Shared pages are <strong>live</strong>. When anyone annotates, replies, or removes a mark — you or a visitor — the change appears on everyone's currently open pages within a few seconds. There's no need to reopen the page, and the page reloads gracefully: if the connection drops, updates are caught up after reconnecting. While you're dragging a mark or typing a note, incoming updates politely wait until you're done.</p>
+        <p>Replies work in both directions: visitors reply to your annotations right on the page, you reply to theirs — with the author's name shown, so the whole discussion stays attached to the document. Annotations from an anonymous account show as <em>Anonymous</em>.</p>
+        <ul class="docs-list">
+          <li>Annotations visitors create don't use up your personal annotation quotas — each share has its own separate collaboration cap (1,000 annotations per share).</li>
+          <li>Images visitors upload with their annotations do count toward your cloud storage.</li>
+        </ul>
+        <p>If a page contains annotations from other accounts that you want to claim as your own, the drawer's <strong>Claim All as Mine</strong> action reassigns every annotation on that page to you (one-way; applies to one page at a time).</p>
       </section>
 
       <section class="docs-section">
         <h2 class="docs-h2" id="tools">Annotation tools on a shared page</h2>
         <p>Shares with <strong>annotate</strong> or <strong>edit</strong> permission open with the full annotation panel. On a computer it docks as a vertical toolbar on the right side of the page — draggable and minimizable — offering:</p>
         <ul class="docs-list">
-          <li><strong>Drawing &amp; marks</strong> — Arrow, Flag, Rectangle frame, Image rect, Freehand line, Text note, Element mark.</li>
+          <li><strong>Drawing &amp; marks</strong> — Arrow, Flag, Rectangle frame, Ellipse, Image rect, Freehand line, Text note, Element mark.</li>
           <li><strong>Text highlights</strong> — select text and tap a color in the popup bar; enable <strong>Auto</strong> and every selection highlights immediately.</li>
           <li><strong>Panel controls</strong> — line width, color, style, the 💬 popup toggle, the annotation list drawer, undo, and help.</li>
         </ul>
@@ -131,17 +137,26 @@
         <p>Shared pages are fully usable on a phone — open the link in a mobile browser, no extension needed. The toolbar docks to the bottom of the screen and wraps onto multiple rows so every control stays visible; it keeps following the visible area as you pinch-zoom. Interactions are touch-first: draw with one finger, pan and zoom with two.</p>
         <p>To fit touch, the mobile tool set is trimmed relative to the desktop panel:</p>
         <ul class="docs-list">
-          <li><strong>Available tools</strong> — Arrow, Image rect, Freehand line, Text note, plus text highlights (press and drag to select text, then tap a color or the note button in the popup bar).</li>
+          <li><strong>Available tools</strong> — Arrow, Ellipse, Image rect, Freehand line, Text note, plus text highlights (press and drag to select text, then tap a color or the note button in the popup bar).</li>
           <li><strong>Not available for creating</strong> — Flag, Rectangle frame, Element mark, and Page screenshot. Existing marks of these kinds still render normally; you just can't add new ones from a phone.</li>
           <li><strong>Box Select Text (mobile only)</strong> — drag a rectangle around a passage and all the text inside it is selected in one go, then the usual style picker appears: tap a color to highlight the whole box as a single annotation. On a desktop, selecting text with a mouse is already one gesture, so this tool isn't needed there.</li>
         </ul>
         <p>Everything else matches the desktop: the annotation list slides up from the bottom as a sheet overlaying the page, collapsed note popups leave a bubble icon you can tap to reopen, and popups stay within the screen as you move or resize them. View-only shares show no toolbar here either.</p>
       </section>
 
+      <section class="docs-section">
+        <h2 class="docs-h2" id="notice-and-compliance">Notice banner &amp; content rules</h2>
+        <ul class="docs-list">
+          <li><strong>Notice banner on shared pages</strong>: except for users on an active Pro plan, shared pages created by anonymous accounts and Free-tier accounts automatically display a top source and risk notice banner (identifying the page as user-published content with a report entry). You must not use styles, scripts, or other means to hide, obscure, or alter this banner. Active Pro accounts hide the banner by default, while remaining fully subject to all content and reporting rules.</li>
+          <li><strong>Publisher responsibility</strong>: you bear full legal responsibility for all content you share and all self-created documents. Uploading, publishing, or distributing unlawful content, phishing, fraud, malware, or infringing material is strictly prohibited.</li>
+          <li><strong>Enforcement</strong>: where shared content violates these rules, administrators may, without prior notice, <strong>directly delete the offending content or disable the associated account</strong>. See Section 3 of our <a href="../../terms-of-service.html">Terms of Service</a>.</li>
+        </ul>
+      </section>
+
 
       <nav class="docs-pager">
         <div class="docs-pager-prev"><a href="cloud-sync.html"><span class="docs-pager-label">Previous</span><span class="docs-pager-title">← Cloud Sync</span></a></div>
-        <div class="docs-pager-next"><a href="plans-and-limits.html"><span class="docs-pager-label">Next</span><span class="docs-pager-title">Plans &amp; Limits →</span></a></div>
+        <div class="docs-pager-next"><a href="site-publishing.html"><span class="docs-pager-label">Next</span><span class="docs-pager-title">Publishing a Local Site →</span></a></div>
       </nav>
     </main>
 

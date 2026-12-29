@@ -87,6 +87,13 @@
       docsLinks[d].setAttribute('href', '/docs/' + ((lang === 'zh') ? 'zh' : 'en') + '/');
     }
 
+    // Deep links into a specific docs page, same language rule as above.
+    var docsPageLinks = document.querySelectorAll('[data-docs-page]');
+    for (var dp = 0; dp < docsPageLinks.length; dp++) {
+      var page = docsPageLinks[dp].getAttribute('data-docs-page');
+      docsPageLinks[dp].setAttribute('href', '/docs/' + ((lang === 'zh') ? 'zh' : 'en') + '/' + page + '.html');
+    }
+
     // Persist preference
     try {
       localStorage.setItem('wpzl_website_lang', lang);

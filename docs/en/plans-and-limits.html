@@ -57,7 +57,7 @@
       </header>
 
       <div class="docs-noscript-nav">
-        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Screenshots &amp; Image Rectangles</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
+        <strong>Pages:</strong> <a href="index.html">Welcome &amp; Quick Start</a> · <a href="annotation-tools.html">Annotation Tools</a> · <a href="manager-page.html">Annotation Manager</a> · <a href="text-highlights.html">Text Highlights</a> · <a href="screenshots-and-image-rects.html">Page Screenshots</a> · <a href="element-marks-and-frames.html">Element Marks &amp; Embedded Frames</a> · <a href="keyboard-shortcuts.html">Keyboard Shortcuts</a> · <a href="ai-agent-bridge.html">AI Agent Bridge (MCP)</a> · <a href="folders-and-favorites.html">Folders &amp; Favorites</a> · <a href="backup-import-export.html">Backup, Import &amp; Export</a> · <a href="cloud-sync.html">Cloud Sync</a> · <a href="sharing-links.html">Sharing Links</a> · <a href="site-publishing.html">Publishing a Local Site</a> · <a href="plans-and-limits.html">Plans &amp; Limits</a> · <a href="own-documents.html">Your Own Documents</a> · <a href="annotating-pdfs.html">Annotating PDFs</a> · <a href="snapshots.html">Page Snapshots</a> · <a href="troubleshooting.html">Troubleshooting</a> · <a href="faq.html">FAQ</a> · <a href="contact-support.html">Contact Support</a>
       </div>
 
       
@@ -70,7 +70,7 @@
               <tr><td>Annotating web pages (10 annotation types)</td><td>✓</td><td>✓</td></tr>
               <tr><td>Annotation Manager, folders, favorites, tags</td><td>✓</td><td>✓</td></tr>
               <tr><td>Cloud sync across devices</td><td>✓ (subject to daily creation caps)</td><td>✓ (higher daily caps)</td></tr>
-              <tr><td>Sharing links &amp; collaboration</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Sharing links &amp; collaboration (live updates on shared pages)</td><td>✓</td><td>✓</td></tr>
               <tr><td>Image cloud upload (images travel across devices)</td><td>✓</td><td>✓</td></tr>
               <tr><td>Total annotations (per account)</td><td>50,000</td><td>1,000,000</td></tr>
               <tr><td>New annotations per day</td><td>100</td><td>2,000</td></tr>
@@ -83,7 +83,11 @@
               <tr><td>Size per snapshot</td><td>Up to 5M characters</td><td>Up to 5M characters</td></tr>
               <tr><td>Active shares (per account)</td><td>3</td><td>200</td></tr>
               <tr><td>Reply pool per shared page</td><td>20</td><td>200</td></tr>
+              <tr><td>Source &amp; risk notice banner on shared pages</td><td>Shown (also applies to anonymous accounts)</td><td>Hidden by default (content rules &amp; reporting still apply)</td></tr>
               <tr><td>Export formats</td><td>JSON / CSV / Markdown</td><td>JSON / CSV / Markdown / HTML</td></tr>
+              <tr><td>Annotating &amp; collaborating on local folders (connected as annotatable sites) — simultaneously active tunnel sites</td><td>1 (tunnel mode only)</td><td>3</td></tr>
+              <tr><td>Annotating &amp; collaborating on local folders — simultaneously active hosted sites</td><td>—</td><td>3</td></tr>
+              <tr><td>Hosted site storage (part of the cloud storage pool)</td><td>—</td><td>512 MB</td></tr>
             </tbody>
           </table>
         </div>
@@ -91,15 +95,15 @@
         <div class="docs-callout docs-callout--note">
           <span class="docs-callout-icon">ℹ</span>
           <div class="docs-callout-body">
-            <div class="docs-callout-title">No account? Local mode</div>
-            <p>You can annotate without signing in — data stays on this device only. Limits match the Free plan (100 new annotations per day, 50,000 total, etc.), but cloud sync, sharing, snapshots, and image upload are off — export your data before switching devices or clearing the browser. Signing in with a free account turns all of those on.</p>
+            <div class="docs-callout-title">No account? You still get an anonymous one (single-device use only)</div>
+            <p>Without signing up, the extension creates an anonymous account automatically with annotation limits matching the Free plan, but it <strong>cannot publish sites</strong> (site publishing requires a registered free account). An anonymous account <strong>cannot use cross-device cloud sync and is for single-device use only</strong>; document "Page mark" and sharing work only during the trial period (currently 20 days — a reminder appears a few days before it ends). Note that if an anonymous account remains unused for <strong>more than 20 consecutive days</strong>, server-side data stored under it (primarily shares and synced self-created documents) may be purged based on server disk capacity — while your local web-page annotations are never auto-synced to our servers and are therefore unaffected. We strongly recommend registering a free regular account to unlock cross-device sync, snapshots, image upload, and site publishing; everything you made moves into the new account automatically.</p>
           </div>
         </div>
       </section>
 
       <section class="docs-section">
         <h2 class="docs-h2" id="usage">Checking your usage</h2>
-        <p>Click your name in the manager header: the user panel shows how much of your plan's annotation and document limits you have used, plus a <strong>cloud storage</strong> bar (images, snapshots, and documents share the same pool).</p>
+        <p>Click your name in the manager header: the user panel shows how much of your plan's annotation and document limits you have used, plus a <strong>cloud storage</strong> bar (images, snapshots, documents, and hosted sites share the same pool).</p>
       </section>
 
       <section class="docs-section">
@@ -113,12 +117,12 @@
 
       <section class="docs-section">
         <h2 class="docs-h2" id="upgrade">Upgrading</h2>
-        <p>Open it from <strong>Go Pro</strong> in the manager header, <strong>Upgrade Pro</strong> in the panel's More menu or the popup, or any upgrade prompt. The upgrade panel shows your current plan, the plans you can buy with prices and durations, and a buy-again preview (time from a repeat purchase is added to your current expiry date). Payment is handled by the checkout page; orders — including the 14-day refund window — are available in the manager under <strong>Orders</strong>.</p>
+        <p>Open it from <strong>Go Pro</strong> in the manager header, <strong>Upgrade Pro</strong> in the panel's More menu or the popup, or any upgrade prompt. The upgrade panel shows your current plan, the plans you can buy with prices and durations, and a buy-again preview (time from a repeat purchase is added to your current expiry date). Payment is handled by the checkout page; orders — including the 14-day refund window — are available in the manager under <strong>Orders</strong>. All users can request a refund within 14 days of payment (review-based); consumers in the EU/EEA and UK additionally have a statutory 14-day right of withdrawal, no reason or approval needed. See the <a href="../terms-of-service.html" target="_blank" rel="noopener">Terms of Service</a>, §5.3, for details.</p>
       </section>
 
 
       <nav class="docs-pager">
-        <div class="docs-pager-prev"><a href="sharing-links.html"><span class="docs-pager-label">Previous</span><span class="docs-pager-title">← Sharing Links</span></a></div>
+        <div class="docs-pager-prev"><a href="site-publishing.html"><span class="docs-pager-label">Previous</span><span class="docs-pager-title">← Publishing a Local Site</span></a></div>
         <div class="docs-pager-next"><a href="own-documents.html"><span class="docs-pager-label">Next</span><span class="docs-pager-title">Your Own Documents →</span></a></div>
       </nav>
     </main>
